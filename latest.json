@@ -1,26 +1,54 @@
 {
-  "generatedAt": "2026-11-28T03:22:32.766Z",
-  "latestPublishedAt": "2026-11-28T01:38:09.000Z",
-  "newItemCount": 6,
-  "dateKey": "2026-11-28",
+  "generatedAt": "2026-11-29T02:21:16.746Z",
+  "latestPublishedAt": "2026-11-28T20:45:00.000Z",
+  "newItemCount": 9,
+  "dateKey": "2026-11-29",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 245,
+  "totalCount": 237,
   "items": [
     {
-      "id": "the-decoder-rockstar-s-ai-dilemma-can-gta-6-s-staggered-release-model-survive-coding-agents",
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rockstar's delayed PC business model is coming under pressure....",
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
+      "id": "the-decoder-robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots",
+      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+      "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates....",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
       "sourceName": "The Decoder",
       "score": 9.7,
       "tags": [
-        "Hot News",
         "Model",
-        "Agent AI"
+        "Research",
+        "Business"
       ],
-      "publishedAt": "2026-11-27T15:37:47.000Z"
+      "publishedAt": "2026-11-28T10:48:18.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-azure-ai-gateway-reaches-general-availability-as-a-standalone-service",
+      "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+      "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-11-28T06:47:00.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-anthropic-introduces-claude-ship-to-review-fix-and-approve-pull-requests-by-policy",
+      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+      "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 9.6,
+      "tags": [
+        "Model",
+        "Agent AI",
+        "Policy",
+        "Business"
+      ],
+      "publishedAt": "2026-11-28T10:08:00.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-meta-brings-code-review-auto-approval-more-mainstream-with-pytorch-greenlight",
@@ -36,66 +64,70 @@
       "publishedAt": "2026-11-27T14:36:00.000Z"
     },
     {
-      "id": "techcrunch-ai-anthropic-s-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.9,
+      "id": "the-decoder-new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes....",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "sourceName": "The Decoder",
+      "score": 9.2,
       "tags": [
         "Model",
-        "Research"
+        "Agent AI",
+        "Research",
+        "Policy",
+        "Infra"
       ],
-      "publishedAt": "2026-11-25T19:44:24.000Z"
+      "publishedAt": "2026-11-28T18:46:09.000Z"
     },
     {
-      "id": "the-decoder-after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead",
-      "title": "After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead",
-      "summary": "Chinese AI companies Z.AI and Moonshot AI have to delay their next flagship models and are looking for new sources of training data. The article After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead appeared first on The Decoder .",
-      "url": "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/",
+      "id": "the-decoder-uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs....",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "sourceName": "The Decoder",
+      "score": 9.2,
+      "tags": [
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-11-28T13:42:00.000Z"
+    },
+    {
+      "id": "the-decoder-google-deepmind-s-humanity-s-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
+      "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+      "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem....",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
       "sourceName": "The Decoder",
       "score": 8.8,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-11-26T15:45:08.000Z"
+      "publishedAt": "2026-11-28T11:12:30.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-deepmind-s-gemini-robotics-2-5-aims-to-make-robots-safer-more-dexterous-and-faster-learners",
-      "title": "DeepMind's Gemini Robotics 2.5 Aims to Make Robots Safer, More Dexterous, and Faster Learners",
-      "summary": "Google DeepMind introduced Gemini Robotics 2.5, a vision-language-action (VLA) model designed to improve robots' dexterity, reliability, and learning speed, while enabling safer operation in unstructured real-world environments. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.7,
+      "id": "techcrunch-ai-sakana-ai-s-ceo-says-its-homegrown-models-are-about-more-than-japan-s-national-security",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.1,
       "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-11-25T17:00:00.000Z"
-    },
-    {
-      "id": "twitter-com-google-deepmind-s-ai-safety-researcher-i-m-not-optimistic",
-      "title": "Google DeepMind's AI safety researcher: \"I'm not optimistic\"",
-      "summary": "Tin AI từ Hacker News AI về \"Google DeepMind's AI safety researcher: \"I'm not optimistic\"\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://twitter.com/alexmichael/status/2125976282303471643",
-      "sourceName": "twitter.com",
-      "score": 8.6,
-      "tags": [
-        "Research",
+        "Model",
         "Policy"
       ],
-      "publishedAt": "2026-11-27T23:59:13.000Z"
+      "publishedAt": "2026-11-28T14:00:00.000Z"
     },
     {
-      "id": "the-decoder-former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it",
-      "title": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it",
-      "summary": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia. The possible consequences, he writes, range from reshaping the global economy to threatening all life on Earth. He's also \"virtually certain\" that AI labs are sitting on \"one or more bombshells\" in cryptography....",
-      "url": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
-      "sourceName": "The Decoder",
-      "score": 8.5,
+      "id": "wsj-com-china-has-matched-anthropic-in-cybersecurity-resetting-ai-race",
+      "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
+      "summary": "Tin AI từ Hacker News AI về \"China Has Matched Anthropic in Cybersecurity, Resetting AI Race\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+      "sourceName": "wsj.com",
+      "score": 7.9,
       "tags": [
-        "Research"
+        "Policy"
       ],
-      "publishedAt": "2026-11-26T19:31:46.000Z"
+      "publishedAt": "2026-11-28T18:35:21.000Z"
     },
     {
       "id": "techcrunch-ai-grand-theft-auto-vi-proves-why-efficiency-isn-t-a-virtue",
@@ -103,7 +135,7 @@
       "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
       "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "sourceName": "TechCrunch AI",
-      "score": 8.5,
+      "score": 7.8,
       "tags": [
         "Hot News"
       ],
@@ -115,7 +147,7 @@
       "summary": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses data prep with hard negatives, distributed InfoNCE loss training on H100 GPUs, automated hyperparameter tuning, and production evaluation using LLM-as-a-judge. By Rachel Shalom",
       "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.5,
+      "score": 7.8,
       "tags": [
         "Model",
         "Agent AI",
@@ -125,41 +157,16 @@
       "publishedAt": "2026-11-26T11:00:00.000Z"
     },
     {
-      "id": "x-com-developers-accuse-claude-models-of-hindering-ai-projects-shift-to-gemini-neon",
-      "title": "Developers Accuse Claude Models of Hindering AI Projects, Shift to Gemini Neon",
-      "summary": "Tin AI từ Hacker News AI về \"Developers Accuse Claude Models of Hindering AI Projects, Shift to Gemini Neon\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://x.com/i/trending/2126468075058811175",
-      "sourceName": "x.com",
-      "score": 8.2,
+      "id": "techcrunch-ai-anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "sourceName": "TechCrunch AI",
+      "score": 7.3,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-11-28T01:38:09.000Z"
-    },
-    {
-      "id": "the-decoder-openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers",
-      "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-      "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple....",
-      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "sourceName": "The Decoder",
-      "score": 8,
-      "tags": [
-        "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-11-27T19:38:37.000Z"
-    },
-    {
-      "id": "techcrunch-ai-nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "sourceName": "TechCrunch AI",
-      "score": 7.8,
-      "tags": [
-        "AI"
-      ],
-      "publishedAt": "2026-11-26T20:03:54.000Z"
+      "publishedAt": "2026-11-28T20:45:00.000Z"
     }
   ]
 }
