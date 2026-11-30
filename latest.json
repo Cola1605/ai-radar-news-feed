@@ -1,27 +1,13 @@
 {
-  "generatedAt": "2026-11-29T02:21:16.746Z",
-  "latestPublishedAt": "2026-11-28T20:45:00.000Z",
-  "newItemCount": 9,
-  "dateKey": "2026-11-29",
+  "generatedAt": "2026-11-30T02:47:25.319Z",
+  "latestPublishedAt": "2026-11-29T22:36:41.000Z",
+  "newItemCount": 5,
+  "dateKey": "2026-11-30",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 237,
+  "totalCount": 232,
   "items": [
-    {
-      "id": "the-decoder-robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots",
-      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-      "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates....",
-      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Model",
-        "Research",
-        "Business"
-      ],
-      "publishedAt": "2026-11-28T10:48:18.000Z"
-    },
     {
       "id": "infoq-ai-ml-data-engineering-azure-ai-gateway-reaches-general-availability-as-a-standalone-service",
       "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
@@ -49,19 +35,6 @@
         "Business"
       ],
       "publishedAt": "2026-11-28T10:08:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-meta-brings-code-review-auto-approval-more-mainstream-with-pytorch-greenlight",
-      "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-      "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 9.4,
-      "tags": [
-        "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-11-27T14:36:00.000Z"
     },
     {
       "id": "the-decoder-new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
@@ -93,16 +66,41 @@
       "publishedAt": "2026-11-28T13:42:00.000Z"
     },
     {
-      "id": "the-decoder-google-deepmind-s-humanity-s-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
-      "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-      "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem....",
-      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "id": "the-decoder-an-expert-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger....",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "sourceName": "The Decoder",
+      "score": 8.9,
+      "tags": [
+        "Hot News"
+      ],
+      "publishedAt": "2026-11-29T19:04:31.000Z"
+    },
+    {
+      "id": "the-decoder-philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues....",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
       "sourceName": "The Decoder",
       "score": 8.8,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-11-28T11:12:30.000Z"
+      "publishedAt": "2026-11-29T14:00:22.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-meta-brings-code-review-auto-approval-more-mainstream-with-pytorch-greenlight",
+      "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
+      "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes. By Andrew Hoblitzell",
+      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 8.7,
+      "tags": [
+        "Model",
+        "Policy"
+      ],
+      "publishedAt": "2026-11-27T14:36:00.000Z"
     },
     {
       "id": "techcrunch-ai-sakana-ai-s-ceo-says-its-homegrown-models-are-about-more-than-japan-s-national-security",
@@ -118,43 +116,17 @@
       "publishedAt": "2026-11-28T14:00:00.000Z"
     },
     {
-      "id": "wsj-com-china-has-matched-anthropic-in-cybersecurity-resetting-ai-race",
-      "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
-      "summary": "Tin AI từ Hacker News AI về \"China Has Matched Anthropic in Cybersecurity, Resetting AI Race\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
-      "sourceName": "wsj.com",
-      "score": 7.9,
-      "tags": [
-        "Policy"
-      ],
-      "publishedAt": "2026-11-28T18:35:21.000Z"
-    },
-    {
-      "id": "techcrunch-ai-grand-theft-auto-vi-proves-why-efficiency-isn-t-a-virtue",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "sourceName": "TechCrunch AI",
-      "score": 7.8,
-      "tags": [
-        "Hot News"
-      ],
-      "publishedAt": "2026-11-26T16:00:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-presentation-finetuning-your-embedding-model-for-better-search-learning-from-agentic-search-at-dell",
-      "title": "Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell",
-      "summary": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses data prep with hard negatives, distributed InfoNCE loss training on H100 GPUs, automated hyperparameter tuning, and production evaluation using LLM-as-a-judge. By Rachel Shalom",
-      "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "id": "infoq-ai-ml-data-engineering-pinecone-introduces-open-source-vector-search-extension-for-postgresql",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 7.8,
+      "score": 7.6,
       "tags": [
-        "Model",
-        "Agent AI",
-        "Research",
-        "Business"
+        "Hot News",
+        "Research"
       ],
-      "publishedAt": "2026-11-26T11:00:00.000Z"
+      "publishedAt": "2026-11-29T08:08:00.000Z"
     },
     {
       "id": "techcrunch-ai-anthropic-denies-that-claude-is-trained-to-sabotage-work",
@@ -167,6 +139,30 @@
         "Model"
       ],
       "publishedAt": "2026-11-28T20:45:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "sourceName": "TechCrunch AI",
+      "score": 7.3,
+      "tags": [
+        "AI"
+      ],
+      "publishedAt": "2026-11-28T17:46:47.000Z"
+    },
+    {
+      "id": "ynetnews-com-microsoft-warns-of-ai-attack-factories-as-flaws-surge-9x",
+      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
+      "summary": "Tin AI từ Hacker News AI về \"Microsoft warns of AI 'attack factories' as flaws surge 9x\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
+      "sourceName": "ynetnews.com",
+      "score": 7.2,
+      "tags": [
+        "AI"
+      ],
+      "publishedAt": "2026-11-29T22:36:41.000Z"
     }
   ]
 }
