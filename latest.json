@@ -1,25 +1,68 @@
 {
-  "generatedAt": "2026-11-30T02:47:25.319Z",
-  "latestPublishedAt": "2026-11-29T22:36:41.000Z",
-  "newItemCount": 5,
-  "dateKey": "2026-11-30",
+  "generatedAt": "2026-12-01T09:59:46.833Z",
+  "latestPublishedAt": "2026-11-30T20:09:28.000Z",
+  "newItemCount": 10,
+  "dateKey": "2026-12-01",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 232,
+  "totalCount": 233,
   "items": [
     {
-      "id": "infoq-ai-ml-data-engineering-azure-ai-gateway-reaches-general-availability-as-a-standalone-service",
-      "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
-      "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "id": "the-decoder-anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
+      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+      "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement....",
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Policy"
+      ],
+      "publishedAt": "2026-11-30T14:55:18.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-microsoft-foundry-adds-an-optimization-loop-for-production-agents",
+      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+      "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
       "score": 9.7,
       "tags": [
         "Hot News",
-        "Model"
+        "Model",
+        "Agent AI",
+        "Research"
       ],
-      "publishedAt": "2026-11-28T06:47:00.000Z"
+      "publishedAt": "2026-11-30T06:31:00.000Z"
+    },
+    {
+      "id": "openai-news-netomi-unlocks-the-agentic-web-for-the-enterprise",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "sourceName": "OpenAI News",
+      "score": 9.6,
+      "tags": [
+        "Model",
+        "Agent AI",
+        "Business"
+      ],
+      "publishedAt": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.9,
+      "tags": [
+        "Hot News",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-11-30T13:47:50.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-anthropic-introduces-claude-ship-to-review-fix-and-approve-pull-requests-by-policy",
@@ -27,7 +70,7 @@
       "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
       "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 9.6,
+      "score": 8.9,
       "tags": [
         "Model",
         "Agent AI",
@@ -37,45 +80,16 @@
       "publishedAt": "2026-11-28T10:08:00.000Z"
     },
     {
-      "id": "the-decoder-new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes....",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "sourceName": "The Decoder",
-      "score": 9.2,
+      "id": "techcrunch-ai-anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.8,
       "tags": [
-        "Model",
-        "Agent AI",
-        "Research",
-        "Policy",
-        "Infra"
+        "Model"
       ],
-      "publishedAt": "2026-11-28T18:46:09.000Z"
-    },
-    {
-      "id": "the-decoder-uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
-      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-      "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs....",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "sourceName": "The Decoder",
-      "score": 9.2,
-      "tags": [
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-11-28T13:42:00.000Z"
-    },
-    {
-      "id": "the-decoder-an-expert-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
-      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger....",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "sourceName": "The Decoder",
-      "score": 8.9,
-      "tags": [
-        "Hot News"
-      ],
-      "publishedAt": "2026-11-29T19:04:31.000Z"
+      "publishedAt": "2026-11-30T15:59:45.000Z"
     },
     {
       "id": "the-decoder-philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
@@ -90,79 +104,66 @@
       "publishedAt": "2026-11-29T14:00:22.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-meta-brings-code-review-auto-approval-more-mainstream-with-pytorch-greenlight",
-      "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-      "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.7,
-      "tags": [
-        "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-11-27T14:36:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-sakana-ai-s-ceo-says-its-homegrown-models-are-about-more-than-japan-s-national-security",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.1,
-      "tags": [
-        "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-11-28T14:00:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-pinecone-introduces-open-source-vector-search-extension-for-postgresql",
-      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
-      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 7.6,
-      "tags": [
-        "Hot News",
-        "Research"
-      ],
-      "publishedAt": "2026-11-29T08:08:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "sourceName": "TechCrunch AI",
-      "score": 7.3,
+      "id": "the-decoder-anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious....",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "sourceName": "The Decoder",
+      "score": 8.8,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-11-28T20:45:00.000Z"
+      "publishedAt": "2026-11-29T12:37:38.000Z"
     },
     {
-      "id": "techcrunch-ai-openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "id": "openai-news-people-must-remain-in-control-of-the-future",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "sourceName": "OpenAI News",
+      "score": 8.7,
+      "tags": [
+        "Policy"
+      ],
+      "publishedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-doordash-cuts-llm-search-costs-by-98-by-decoupling-retrieval-from-reasoning",
+      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding. By Leela Kumili",
+      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 8.6,
+      "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-11-30T14:55:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-openai-s-latest-model-cracked-a-historical-mystery-that-s-a-warning-for-the-future",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
       "sourceName": "TechCrunch AI",
-      "score": 7.3,
+      "score": 8.4,
       "tags": [
-        "AI"
+        "Model"
       ],
-      "publishedAt": "2026-11-28T17:46:47.000Z"
+      "publishedAt": "2026-11-30T20:09:28.000Z"
     },
     {
-      "id": "ynetnews-com-microsoft-warns-of-ai-attack-factories-as-flaws-surge-9x",
-      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
-      "summary": "Tin AI từ Hacker News AI về \"Microsoft warns of AI 'attack factories' as flaws surge 9x\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
-      "sourceName": "ynetnews.com",
-      "score": 7.2,
+      "id": "the-decoder-anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers",
+      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+      "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder .",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+      "sourceName": "The Decoder",
+      "score": 8.1,
       "tags": [
-        "AI"
+        "Model",
+        "Research"
       ],
-      "publishedAt": "2026-11-29T22:36:41.000Z"
+      "publishedAt": "2026-11-30T19:10:31.000Z"
     }
   ]
 }
