@@ -1,26 +1,69 @@
 {
-  "generatedAt": "2026-12-01T09:59:46.833Z",
-  "latestPublishedAt": "2026-11-30T20:09:28.000Z",
+  "generatedAt": "2026-12-02T16:52:53.727Z",
+  "latestPublishedAt": "2026-12-02T15:01:49.000Z",
   "newItemCount": 10,
-  "dateKey": "2026-12-01",
+  "dateKey": "2026-12-02",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 233,
+  "totalCount": 236,
   "items": [
     {
-      "id": "the-decoder-anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
-      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-      "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement....",
-      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "id": "the-decoder-google-deepmind-s-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
+      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+      "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters....",
+      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-02T12:59:04.000Z"
+    },
+    {
+      "id": "the-decoder-amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028",
+      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+      "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia....",
+      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
       "sourceName": "The Decoder",
       "score": 9.7,
       "tags": [
         "Hot News",
         "Model",
+        "Infra"
+      ],
+      "publishedAt": "2026-12-02T12:41:00.000Z"
+    },
+    {
+      "id": "the-decoder-uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards",
+      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control....",
+      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Model",
+        "Agent AI",
+        "Research",
         "Policy"
       ],
-      "publishedAt": "2026-11-30T14:55:18.000Z"
+      "publishedAt": "2026-12-01T19:57:20.000Z"
+    },
+    {
+      "id": "techcrunch-ai-openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "sourceName": "TechCrunch AI",
+      "score": 9.7,
+      "tags": [
+        "Model",
+        "Agent AI",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-01T18:59:25.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-microsoft-foundry-adds-an-optimization-loop-for-production-agents",
@@ -38,12 +81,65 @@
       "publishedAt": "2026-11-30T06:31:00.000Z"
     },
     {
+      "id": "the-decoder-us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-won-t-lose-that-lead-anytime-soon",
+      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon appeared first on The Decoder .",
+      "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+      "sourceName": "The Decoder",
+      "score": 9.5,
+      "tags": [
+        "Model",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-02T15:01:49.000Z"
+    },
+    {
+      "id": "mit-technology-review-anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "sourceName": "MIT Technology Review",
+      "score": 9.1,
+      "tags": [
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-01T10:25:16.000Z"
+    },
+    {
+      "id": "techcrunch-ai-amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "sourceName": "TechCrunch AI",
+      "score": 9,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Business"
+      ],
+      "publishedAt": "2026-12-01T17:45:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.9,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-02T14:00:00.000Z"
+    },
+    {
       "id": "openai-news-netomi-unlocks-the-agentic-web-for-the-enterprise",
       "title": "Netomi unlocks the agentic web for the enterprise",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "sourceName": "OpenAI News",
-      "score": 9.6,
+      "score": 8.9,
       "tags": [
         "Model",
         "Agent AI",
@@ -52,118 +148,29 @@
       "publishedAt": "2026-11-30T08:00:00.000Z"
     },
     {
-      "id": "techcrunch-ai-amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.9,
-      "tags": [
-        "Hot News",
-        "Agent AI"
-      ],
-      "publishedAt": "2026-11-30T13:47:50.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-anthropic-introduces-claude-ship-to-review-fix-and-approve-pull-requests-by-policy",
-      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
-      "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
-      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.9,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Policy",
-        "Business"
-      ],
-      "publishedAt": "2026-11-28T10:08:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.8,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-11-30T15:59:45.000Z"
-    },
-    {
-      "id": "the-decoder-philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
-      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-      "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues....",
-      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "sourceName": "The Decoder",
-      "score": 8.8,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-11-29T14:00:22.000Z"
-    },
-    {
-      "id": "the-decoder-anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious....",
-      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "sourceName": "The Decoder",
-      "score": 8.8,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-11-29T12:37:38.000Z"
-    },
-    {
-      "id": "openai-news-people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "id": "openai-news-bringing-dots-to-more-people-in-chatgpt",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "sourceName": "OpenAI News",
       "score": 8.7,
       "tags": [
-        "Policy"
-      ],
-      "publishedAt": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-doordash-cuts-llm-search-costs-by-98-by-decoupling-retrieval-from-reasoning",
-      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
-      "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding. By Leela Kumili",
-      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.6,
-      "tags": [
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-11-30T14:55:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-openai-s-latest-model-cracked-a-historical-mystery-that-s-a-warning-for-the-future",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.4,
-      "tags": [
+        "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-11-30T20:09:28.000Z"
+      "publishedAt": "2026-12-02T00:00:00.000Z"
     },
     {
-      "id": "the-decoder-anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers",
-      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-      "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder .",
-      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-      "sourceName": "The Decoder",
-      "score": 8.1,
+      "id": "google-deepmind-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "Tin AI từ Google DeepMind về \"CellGemma: Predicting cell responses to help accelerate cancer research\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "sourceName": "Google DeepMind",
+      "score": 8.7,
       "tags": [
-        "Model",
         "Research"
       ],
-      "publishedAt": "2026-11-30T19:10:31.000Z"
+      "publishedAt": "2026-12-01T17:01:46.000Z"
     }
   ]
 }
