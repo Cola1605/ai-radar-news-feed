@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T16:52:53.727Z",
+  "generatedAt": "2026-12-02T18:22:12.563Z",
   "latestPublishedAt": "2026-12-02T15:01:49.000Z",
-  "newItemCount": 10,
-  "dateKey": "2026-12-02",
+  "newItemCount": 1,
+  "dateKey": "2026-12-03",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 236,
+  "totalCount": 237,
   "items": [
     {
       "id": "the-decoder-google-deepmind-s-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
@@ -34,21 +34,6 @@
         "Infra"
       ],
       "publishedAt": "2026-12-02T12:41:00.000Z"
-    },
-    {
-      "id": "the-decoder-uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards",
-      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control....",
-      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-01T19:57:20.000Z"
     },
     {
       "id": "techcrunch-ai-openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
@@ -119,6 +104,20 @@
         "Business"
       ],
       "publishedAt": "2026-12-01T17:45:00.000Z"
+    },
+    {
+      "id": "the-decoder-openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+      "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on The Decoder .",
+      "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "sourceName": "The Decoder",
+      "score": 8.9,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-02T14:43:22.000Z"
     },
     {
       "id": "techcrunch-ai-aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
