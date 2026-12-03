@@ -1,46 +1,19 @@
 {
-  "generatedAt": "2026-12-02T18:22:12.563Z",
-  "latestPublishedAt": "2026-12-02T15:01:49.000Z",
-  "newItemCount": 1,
-  "dateKey": "2026-12-03",
+  "generatedAt": "2026-12-03T21:02:03.894Z",
+  "latestPublishedAt": "2026-12-03T19:53:21.000Z",
+  "newItemCount": 10,
+  "dateKey": "2026-12-04",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 237,
+  "totalCount": 248,
   "items": [
     {
-      "id": "the-decoder-google-deepmind-s-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
-      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-      "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters....",
-      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+      "id": "the-decoder-openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators",
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the British AI Safety Institute says monitoring capabilities are developing too slowly relative to model progress....",
+      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
       "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-02T12:59:04.000Z"
-    },
-    {
-      "id": "the-decoder-amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028",
-      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-      "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia....",
-      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Infra"
-      ],
-      "publishedAt": "2026-12-02T12:41:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "sourceName": "TechCrunch AI",
       "score": 9.7,
       "tags": [
         "Model",
@@ -48,81 +21,80 @@
         "Research",
         "Policy"
       ],
-      "publishedAt": "2026-12-01T18:59:25.000Z"
+      "publishedAt": "2026-12-03T19:53:21.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-microsoft-foundry-adds-an-optimization-loop-for-production-agents",
-      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
-      "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "id": "the-decoder-google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally....",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "sourceName": "The Decoder",
       "score": 9.7,
       "tags": [
         "Hot News",
         "Model",
-        "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-11-30T06:31:00.000Z"
+      "publishedAt": "2026-12-03T19:21:05.000Z"
     },
     {
-      "id": "the-decoder-us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-won-t-lose-that-lead-anytime-soon",
-      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon appeared first on The Decoder .",
-      "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+      "id": "the-decoder-google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis....",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
       "sourceName": "The Decoder",
-      "score": 9.5,
-      "tags": [
-        "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-02T15:01:49.000Z"
-    },
-    {
-      "id": "mit-technology-review-anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "sourceName": "MIT Technology Review",
-      "score": 9.1,
-      "tags": [
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-01T10:25:16.000Z"
-    },
-    {
-      "id": "techcrunch-ai-amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "sourceName": "TechCrunch AI",
-      "score": 9,
+      "score": 9.7,
       "tags": [
         "Hot News",
         "Model",
-        "Business"
+        "Research"
       ],
-      "publishedAt": "2026-12-01T17:45:00.000Z"
+      "publishedAt": "2026-12-02T19:43:05.000Z"
     },
     {
-      "id": "the-decoder-openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers",
-      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-      "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on The Decoder .",
-      "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "id": "the-decoder-cloudflare-accelerates-its-quantum-safe-rollout-to-2027-as-germany-s-cyber-agency-joins-a-transatlantic-ai-warning",
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+      "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed on something....",
+      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
       "sourceName": "The Decoder",
-      "score": 8.9,
+      "score": 9.6,
       "tags": [
         "Hot News",
-        "Model",
-        "Agent AI"
+        "Policy",
+        "Infra"
       ],
-      "publishedAt": "2026-12-02T14:43:22.000Z"
+      "publishedAt": "2026-12-03T14:21:39.000Z"
+    },
+    {
+      "id": "google-research-introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "summary": "Tin AI từ Google Research về \"Introducing MedGemma 2: Our most capable open model for health AI developers\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "sourceName": "Google Research",
+      "score": 9.3,
+      "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-03T17:11:00.000Z"
+    },
+    {
+      "id": "openai-news-the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourceName": "OpenAI News",
+      "score": 9.3,
+      "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-02T20:00:00.000Z"
     },
     {
       "id": "techcrunch-ai-aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "sourceName": "TechCrunch AI",
       "score": 8.9,
@@ -131,20 +103,6 @@
         "Model"
       ],
       "publishedAt": "2026-12-02T14:00:00.000Z"
-    },
-    {
-      "id": "openai-news-netomi-unlocks-the-agentic-web-for-the-enterprise",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "sourceName": "OpenAI News",
-      "score": 8.9,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Business"
-      ],
-      "publishedAt": "2026-11-30T08:00:00.000Z"
     },
     {
       "id": "openai-news-bringing-dots-to-more-people-in-chatgpt",
@@ -160,16 +118,55 @@
       "publishedAt": "2026-12-02T00:00:00.000Z"
     },
     {
-      "id": "google-deepmind-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "Tin AI từ Google DeepMind về \"CellGemma: Predicting cell responses to help accelerate cancer research\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "sourceName": "Google DeepMind",
-      "score": 8.7,
+      "id": "techcrunch-ai-sequoia-index-and-bessemer-back-ora-s-75m-bet-to-make-the-web-ready-for-ai-agents",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.6,
       "tags": [
+        "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-12-01T17:01:46.000Z"
+      "publishedAt": "2026-12-02T13:00:00.000Z"
+    },
+    {
+      "id": "openai-news-how-godaddy-brings-openai-daybreak-into-everyday-security-work",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "sourceName": "OpenAI News",
+      "score": 8.3,
+      "tags": [
+        "Policy"
+      ],
+      "publishedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-warren-tears-into-nvidia-s-huang-over-china-chip-sales-and-trump-ties",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.1,
+      "tags": [
+        "Policy"
+      ],
+      "publishedAt": "2026-12-03T15:48:02.000Z"
+    },
+    {
+      "id": "openai-news-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-to-chatgpt-and-dots",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "sourceName": "OpenAI News",
+      "score": 8.1,
+      "tags": [
+        "Model",
+        "Agent AI",
+        "Business"
+      ],
+      "publishedAt": "2026-12-02T01:05:00.000Z"
     }
   ]
 }
