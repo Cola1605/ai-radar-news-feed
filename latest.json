@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T21:02:03.894Z",
-  "latestPublishedAt": "2026-12-03T19:53:21.000Z",
-  "newItemCount": 10,
+  "generatedAt": "2026-12-04T10:42:28.524Z",
+  "latestPublishedAt": "2026-12-04T10:00:00.000Z",
+  "newItemCount": 3,
   "dateKey": "2026-12-04",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 248,
+  "totalCount": 244,
   "items": [
     {
       "id": "the-decoder-openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators",
@@ -105,47 +105,45 @@
       "publishedAt": "2026-12-02T14:00:00.000Z"
     },
     {
-      "id": "openai-news-bringing-dots-to-more-people-in-chatgpt",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "sourceName": "OpenAI News",
-      "score": 8.7,
+      "id": "mit-technology-review-here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "sourceName": "MIT Technology Review",
+      "score": 8.8,
       "tags": [
-        "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-12-02T00:00:00.000Z"
+      "publishedAt": "2026-12-04T10:00:00.000Z"
     },
     {
-      "id": "techcrunch-ai-sequoia-index-and-bessemer-back-ora-s-75m-bet-to-make-the-web-ready-for-ai-agents",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.6,
+      "id": "infoq-ai-ml-data-engineering-azure-horizondb-reaches-general-availability-with-vector-search-and-ai-functions-inside-postgresq",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "summary": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 8.8,
       "tags": [
-        "Agent AI",
-        "Research"
+        "Hot News"
       ],
-      "publishedAt": "2026-12-02T13:00:00.000Z"
+      "publishedAt": "2026-12-04T08:13:00.000Z"
     },
     {
-      "id": "openai-news-how-godaddy-brings-openai-daybreak-into-everyday-security-work",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "sourceName": "OpenAI News",
-      "score": 8.3,
+      "id": "news-ycombinator-com-tell-hn-the-next-frontier-in-ai-is-making-it-sound-like-a-normal-person",
+      "title": "Tell HN: The next frontier in AI is making it sound like a normal person",
+      "summary": "So that I can understand what in the hell it's trying to say. We nailed this in 2020 before RLHF. Then we destroyed it and it's been steadily getting worse. I can't even prove it to you because OpenAI shut down Davinci a few weeks ago. The last non-cringe LLM on the planet. You'll have to take my word for it. It just sounded like a guy....",
+      "url": "https://news.ycombinator.com/item?id=50757067",
+      "sourceName": "news.ycombinator.com",
+      "score": 8.2,
       "tags": [
-        "Policy"
+        "Model"
       ],
-      "publishedAt": "2026-12-02T00:00:00.000Z"
+      "publishedAt": "2026-12-04T06:13:05.000Z"
     },
     {
       "id": "techcrunch-ai-warren-tears-into-nvidia-s-huang-over-china-chip-sales-and-trump-ties",
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
       "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
       "sourceName": "TechCrunch AI",
       "score": 8.1,
@@ -155,18 +153,17 @@
       "publishedAt": "2026-12-03T15:48:02.000Z"
     },
     {
-      "id": "openai-news-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-to-chatgpt-and-dots",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "id": "openai-news-bringing-dots-to-more-people-in-chatgpt",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "sourceName": "OpenAI News",
-      "score": 8.1,
+      "score": 8,
       "tags": [
-        "Model",
-        "Agent AI",
-        "Business"
+        "Hot News",
+        "Model"
       ],
-      "publishedAt": "2026-12-02T01:05:00.000Z"
+      "publishedAt": "2026-12-02T00:00:00.000Z"
     }
   ]
 }

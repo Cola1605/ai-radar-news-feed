@@ -1,6 +1,6 @@
 # Horizon Bản tin hằng ngày - 2026-12-04
 
-> Đã chọn 12 tin quan trọng từ 248 mục.
+> Đã chọn 12 tin quan trọng từ 244 mục.
 
 1. [OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators](#the-decoder-openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators) ⭐️ 9.7/10
 2. [Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers](#the-decoder-google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers) ⭐️ 9.7/10
@@ -9,11 +9,11 @@
 5. [Introducing MedGemma 2: Our most capable open model for health AI developers](#google-research-introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers) ⭐️ 9.3/10
 6. [The demand for frontier intelligence](#openai-news-the-demand-for-frontier-intelligence) ⭐️ 9.3/10
 7. [AWS is making Anthropic Claude available on-premises for the first time](#techcrunch-ai-aws-is-making-anthropic-claude-available-on-premises-for-the-first-time) ⭐️ 8.9/10
-8. [Bringing dots to more people in ChatGPT](#openai-news-bringing-dots-to-more-people-in-chatgpt) ⭐️ 8.7/10
-9. [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](#techcrunch-ai-sequoia-index-and-bessemer-back-ora-s-75m-bet-to-make-the-web-ready-for-ai-agents) ⭐️ 8.6/10
-10. [How GoDaddy brings OpenAI Daybreak into everyday security work](#openai-news-how-godaddy-brings-openai-daybreak-into-everyday-security-work) ⭐️ 8.3/10
+8. [Here’s how AI is hijacking the drug industry from the inside](#mit-technology-review-here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside) ⭐️ 8.8/10
+9. [Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ](#infoq-ai-ml-data-engineering-azure-horizondb-reaches-general-availability-with-vector-search-and-ai-functions-inside-postgresq) ⭐️ 8.8/10
+10. [Tell HN: The next frontier in AI is making it sound like a normal person](#news-ycombinator-com-tell-hn-the-next-frontier-in-ai-is-making-it-sound-like-a-normal-person) ⭐️ 8.2/10
 11. [Warren tears into Nvidia’s Huang over China chip sales and Trump ties](#techcrunch-ai-warren-tears-into-nvidia-s-huang-over-china-chip-sales-and-trump-ties) ⭐️ 8.1/10
-12. [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](#openai-news-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-to-chatgpt-and-dots) ⭐️ 8.1/10
+12. [Bringing dots to more people in ChatGPT](#openai-news-bringing-dots-to-more-people-in-chatgpt) ⭐️ 8/10
 
 ---
 
@@ -94,43 +94,43 @@ TechCrunch AI · 2026-12-02T14:00:00.000Z
 
 ---
 
-<a id="openai-news-bringing-dots-to-more-people-in-chatgpt"></a>
-## [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) ⭐️ 8.7/10
+<a id="mit-technology-review-here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside"></a>
+## [Here’s how AI is hijacking the drug industry from the inside](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/) ⭐️ 8.8/10
 
-Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
+In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…
 
-OpenAI News · 2026-12-02T00:00:00.000Z
+MIT Technology Review · 2026-12-04T10:00:00.000Z
 
-**Thẻ**: `#Hot News`, `#Model`
-
----
-
-<a id="techcrunch-ai-sequoia-index-and-bessemer-back-ora-s-75m-bet-to-make-the-web-ready-for-ai-agents"></a>
-## [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) ⭐️ 8.6/10
-
-Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.
-
-TechCrunch AI · 2026-12-02T13:00:00.000Z
-
-**Thẻ**: `#Agent AI`, `#Research`
+**Thẻ**: `#Model`
 
 ---
 
-<a id="openai-news-how-godaddy-brings-openai-daybreak-into-everyday-security-work"></a>
-## [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy) ⭐️ 8.3/10
+<a id="infoq-ai-ml-data-engineering-azure-horizondb-reaches-general-availability-with-vector-search-and-ai-functions-inside-postgresq"></a>
+## [Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ](https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) ⭐️ 8.8/10
 
-GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
+Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers
 
-OpenAI News · 2026-12-02T00:00:00.000Z
+InfoQ AI/ML/Data Engineering · 2026-12-04T08:13:00.000Z
 
-**Thẻ**: `#Policy`
+**Thẻ**: `#Hot News`
+
+---
+
+<a id="news-ycombinator-com-tell-hn-the-next-frontier-in-ai-is-making-it-sound-like-a-normal-person"></a>
+## [Tell HN: The next frontier in AI is making it sound like a normal person](https://news.ycombinator.com/item?id=50757067) ⭐️ 8.2/10
+
+So that I can understand what in the hell it's trying to say. We nailed this in 2020 before RLHF. Then we destroyed it and it's been steadily getting worse. I can't even prove it to you because OpenAI shut down Davinci a few weeks ago. The last non-cringe LLM on the planet. You'll have to take my word for it. It just sounded like a guy....
+
+news.ycombinator.com · 2026-12-04T06:13:05.000Z
+
+**Thẻ**: `#Model`
 
 ---
 
 <a id="techcrunch-ai-warren-tears-into-nvidia-s-huang-over-china-chip-sales-and-trump-ties"></a>
 ## [Warren tears into Nvidia’s Huang over China chip sales and Trump ties](https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/) ⭐️ 8.1/10
 
-Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.
+Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.
 
 TechCrunch AI · 2026-12-03T15:48:02.000Z
 
@@ -138,13 +138,13 @@ TechCrunch AI · 2026-12-03T15:48:02.000Z
 
 ---
 
-<a id="openai-news-openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-to-chatgpt-and-dots"></a>
-## [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) ⭐️ 8.1/10
+<a id="openai-news-bringing-dots-to-more-people-in-chatgpt"></a>
+## [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) ⭐️ 8/10
 
-OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
+Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
 
-OpenAI News · 2026-12-02T01:05:00.000Z
+OpenAI News · 2026-12-02T00:00:00.000Z
 
-**Thẻ**: `#Model`, `#Agent AI`, `#Business`
+**Thẻ**: `#Hot News`, `#Model`
 
 ---
