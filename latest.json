@@ -1,52 +1,79 @@
 {
-  "generatedAt": "2026-12-05T02:57:13.243Z",
-  "latestPublishedAt": "2026-12-05T00:14:47.000Z",
-  "newItemCount": 8,
-  "dateKey": "2026-12-05",
+  "generatedAt": "2026-12-06T02:28:31.513Z",
+  "latestPublishedAt": "2026-12-05T22:28:08.000Z",
+  "newItemCount": 6,
+  "dateKey": "2026-12-06",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 244,
+  "totalCount": 238,
   "items": [
     {
-      "id": "the-decoder-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor",
-      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang....",
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "id": "techcrunch-ai-openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-an-immediate-threat",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "sourceName": "TechCrunch AI",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-05T20:22:40.000Z"
+    },
+    {
+      "id": "the-decoder-openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret....",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
       "sourceName": "The Decoder",
-      "score": 9.5,
+      "score": 9.7,
       "tags": [
         "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-12-04T10:17:36.000Z"
+      "publishedAt": "2026-12-05T20:04:56.000Z"
     },
     {
-      "id": "google-research-introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "summary": "Tin AI từ Google Research về \"Introducing MedGemma 2: Our most capable open model for health AI developers\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "sourceName": "Google Research",
-      "score": 9.3,
+      "id": "the-decoder-openai-s-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help",
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time....",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "sourceName": "The Decoder",
+      "score": 9.5,
       "tags": [
         "Model",
-        "Research"
+        "Policy"
       ],
-      "publishedAt": "2026-12-03T17:11:00.000Z"
+      "publishedAt": "2026-12-05T10:29:04.000Z"
     },
     {
-      "id": "the-decoder-openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
-      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-      "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder .",
-      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "id": "the-decoder-minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder .",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
       "sourceName": "The Decoder",
-      "score": 9,
+      "score": 9.2,
       "tags": [
         "Hot News",
         "Model",
-        "Business"
+        "Research"
       ],
-      "publishedAt": "2026-12-04T11:23:35.000Z"
+      "publishedAt": "2026-12-05T13:10:04.000Z"
+    },
+    {
+      "id": "officechai-com-deepmind-releases-ai-generated-lean-formalizations-of-28-000-math-papers",
+      "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+      "summary": "Tin AI từ Hacker News AI về \"DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
+      "sourceName": "officechai.com",
+      "score": 9,
+      "tags": [
+        "Hot News",
+        "Research"
+      ],
+      "publishedAt": "2026-12-05T22:28:08.000Z"
     },
     {
       "id": "techcrunch-ai-openai-s-annualized-revenue-reportedly-hovers-at-50b",
@@ -60,6 +87,19 @@
         "Business"
       ],
       "publishedAt": "2026-12-05T00:14:47.000Z"
+    },
+    {
+      "id": "the-decoder-the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first on The Decoder .",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "sourceName": "The Decoder",
+      "score": 8.8,
+      "tags": [
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-05T20:00:14.000Z"
     },
     {
       "id": "mit-technology-review-here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside",
@@ -86,19 +126,6 @@
       "publishedAt": "2026-12-04T08:13:00.000Z"
     },
     {
-      "id": "openai-news-the-demand-for-frontier-intelligence",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "sourceName": "OpenAI News",
-      "score": 8.7,
-      "tags": [
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-12-02T20:00:00.000Z"
-    },
-    {
       "id": "openai-news-expanding-ai-access-for-california-s-public-servants",
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
@@ -112,16 +139,17 @@
       "publishedAt": "2026-12-04T16:00:00.000Z"
     },
     {
-      "id": "the-decoder-confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography",
-      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-      "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams....",
-      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
-      "sourceName": "The Decoder",
-      "score": 8.5,
+      "id": "google-research-introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "summary": "Tin AI từ Google Research về \"Introducing MedGemma 2: Our most capable open model for health AI developers\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "sourceName": "Google Research",
+      "score": 8.6,
       "tags": [
+        "Model",
         "Research"
       ],
-      "publishedAt": "2026-12-04T11:27:36.000Z"
+      "publishedAt": "2026-12-03T17:11:00.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-aws-introduces-greenlight-to-draft-and-formally-verify-policies-for-ai-agents",
@@ -134,31 +162,6 @@
         "Agent AI"
       ],
       "publishedAt": "2026-12-04T10:33:00.000Z"
-    },
-    {
-      "id": "google-research-commitment-tuning-training-reasoning-models-without-annotated-rationales",
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "summary": "Tin AI từ Google Research về \"Commitment tuning: Training reasoning models without annotated rationales\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "sourceName": "Google Research",
-      "score": 8.2,
-      "tags": [
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-12-04T16:05:12.000Z"
-    },
-    {
-      "id": "techcrunch-ai-openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.1,
-      "tags": [
-        "Research"
-      ],
-      "publishedAt": "2026-12-04T21:02:42.000Z"
     }
   ]
 }
