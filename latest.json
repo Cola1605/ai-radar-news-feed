@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T02:28:31.513Z",
-  "latestPublishedAt": "2026-12-05T22:28:08.000Z",
-  "newItemCount": 6,
-  "dateKey": "2026-12-06",
+  "generatedAt": "2026-12-07T02:42:29.028Z",
+  "latestPublishedAt": "2026-12-06T20:07:00.000Z",
+  "newItemCount": 4,
+  "dateKey": "2026-12-07",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 238,
+  "totalCount": 231,
   "items": [
     {
       "id": "techcrunch-ai-openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-an-immediate-threat",
@@ -36,57 +36,17 @@
       "publishedAt": "2026-12-05T20:04:56.000Z"
     },
     {
-      "id": "the-decoder-openai-s-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help",
-      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time....",
-      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "id": "the-decoder-an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up",
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder .",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
       "sourceName": "The Decoder",
       "score": 9.5,
       "tags": [
         "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-05T10:29:04.000Z"
-    },
-    {
-      "id": "the-decoder-minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
-      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder .",
-      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-      "sourceName": "The Decoder",
-      "score": 9.2,
-      "tags": [
-        "Hot News",
-        "Model",
         "Research"
       ],
-      "publishedAt": "2026-12-05T13:10:04.000Z"
-    },
-    {
-      "id": "officechai-com-deepmind-releases-ai-generated-lean-formalizations-of-28-000-math-papers",
-      "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
-      "summary": "Tin AI từ Hacker News AI về \"DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
-      "sourceName": "officechai.com",
-      "score": 9,
-      "tags": [
-        "Hot News",
-        "Research"
-      ],
-      "publishedAt": "2026-12-05T22:28:08.000Z"
-    },
-    {
-      "id": "techcrunch-ai-openai-s-annualized-revenue-reportedly-hovers-at-50b",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.9,
-      "tags": [
-        "Model",
-        "Business"
-      ],
-      "publishedAt": "2026-12-05T00:14:47.000Z"
+      "publishedAt": "2026-12-06T09:57:43.000Z"
     },
     {
       "id": "the-decoder-the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
@@ -102,12 +62,51 @@
       "publishedAt": "2026-12-05T20:00:14.000Z"
     },
     {
+      "id": "the-decoder-chinese-ai-developers-target-google-s-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder .",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "sourceName": "The Decoder",
+      "score": 8.8,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-05T16:07:52.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlights",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 8.3,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-06T20:07:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-openai-s-annualized-revenue-reportedly-hovers-at-50b",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.3,
+      "tags": [
+        "Model",
+        "Business"
+      ],
+      "publishedAt": "2026-12-05T00:14:47.000Z"
+    },
+    {
       "id": "mit-technology-review-here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside",
       "title": "Here’s how AI is hijacking the drug industry from the inside",
       "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
       "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "sourceName": "MIT Technology Review",
-      "score": 8.8,
+      "score": 8.1,
       "tags": [
         "Model"
       ],
@@ -119,7 +118,7 @@
       "summary": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
       "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.8,
+      "score": 8.1,
       "tags": [
         "Hot News"
       ],
@@ -131,7 +130,7 @@
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "sourceName": "OpenAI News",
-      "score": 8.6,
+      "score": 7.8,
       "tags": [
         "Model",
         "Business"
@@ -139,29 +138,28 @@
       "publishedAt": "2026-12-04T16:00:00.000Z"
     },
     {
-      "id": "google-research-introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "summary": "Tin AI từ Google Research về \"Introducing MedGemma 2: Our most capable open model for health AI developers\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "sourceName": "Google Research",
-      "score": 8.6,
-      "tags": [
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-12-03T17:11:00.000Z"
-    },
-    {
       "id": "infoq-ai-ml-data-engineering-aws-introduces-greenlight-to-draft-and-formally-verify-policies-for-ai-agents",
       "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
       "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
       "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.3,
+      "score": 7.6,
       "tags": [
         "Agent AI"
       ],
       "publishedAt": "2026-12-04T10:33:00.000Z"
+    },
+    {
+      "id": "openai-news-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "sourceName": "OpenAI News",
+      "score": 7.5,
+      "tags": [
+        "AI"
+      ],
+      "publishedAt": "2026-12-05T09:00:00.000Z"
     }
   ]
 }
