@@ -1,20 +1,36 @@
 {
-  "generatedAt": "2026-12-07T02:42:29.028Z",
-  "latestPublishedAt": "2026-12-06T20:07:00.000Z",
-  "newItemCount": 4,
-  "dateKey": "2026-12-07",
+  "generatedAt": "2026-12-08T07:10:27.107Z",
+  "latestPublishedAt": "2026-12-07T21:23:35.000Z",
+  "newItemCount": 10,
+  "dateKey": "2026-12-08",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 231,
+  "totalCount": 229,
   "items": [
+    {
+      "id": "infoq-ai-ml-data-engineering-openai-builds-llm-based-ad-stack-for-chatgpt-reaching-1b-revenue-run-rate",
+      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+      "summary": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Leela Kumili",
+      "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Research",
+        "Business",
+        "Infra"
+      ],
+      "publishedAt": "2026-12-07T14:31:00.000Z"
+    },
     {
       "id": "techcrunch-ai-openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-an-immediate-threat",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "sourceName": "TechCrunch AI",
-      "score": 9.7,
+      "score": 9.3,
       "tags": [
         "Hot News",
         "Research",
@@ -23,59 +39,73 @@
       "publishedAt": "2026-12-05T20:22:40.000Z"
     },
     {
-      "id": "the-decoder-openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade",
-      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-      "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret....",
-      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
+      "id": "techcrunch-ai-nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.8,
       "tags": [
-        "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-12-05T20:04:56.000Z"
+      "publishedAt": "2026-12-07T21:23:35.000Z"
     },
     {
-      "id": "the-decoder-an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up",
-      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder .",
-      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "id": "the-decoder-cohere-s-transcribe-2-tops-open-weight-speech-recognition-benchmarks",
+      "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+      "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder .",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
       "sourceName": "The Decoder",
-      "score": 9.5,
+      "score": 8.8,
       "tags": [
+        "Hot News",
         "Model",
         "Research"
       ],
-      "publishedAt": "2026-12-06T09:57:43.000Z"
+      "publishedAt": "2026-12-07T18:34:50.000Z"
     },
     {
-      "id": "the-decoder-the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
-      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first on The Decoder .",
-      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "id": "the-decoder-us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internet-s-encryption",
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do not affect quantum-resistant standards....",
+      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
       "sourceName": "The Decoder",
-      "score": 8.8,
+      "score": 8.5,
       "tags": [
+        "Research"
+      ],
+      "publishedAt": "2026-12-07T09:37:20.000Z"
+    },
+    {
+      "id": "the-decoder-anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules",
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules appeared first on The Decoder .",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "sourceName": "The Decoder",
+      "score": 8.4,
+      "tags": [
+        "Policy"
+      ],
+      "publishedAt": "2026-12-07T16:09:36.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-aws-relaunches-amplify-as-a-full-stack-platform-with-postgres-and-agent-driven-deploys",
+      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+      "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 8.3,
+      "tags": [
+        "Hot News",
         "Model",
-        "Agent AI"
+        "Agent AI",
+        "Infra"
       ],
-      "publishedAt": "2026-12-05T20:00:14.000Z"
-    },
-    {
-      "id": "the-decoder-chinese-ai-developers-target-google-s-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
-      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder .",
-      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-      "sourceName": "The Decoder",
-      "score": 8.8,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-05T16:07:52.000Z"
+      "publishedAt": "2026-12-07T07:51:00.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlights",
-      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
       "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
       "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
@@ -88,78 +118,56 @@
       "publishedAt": "2026-12-06T20:07:00.000Z"
     },
     {
-      "id": "techcrunch-ai-openai-s-annualized-revenue-reportedly-hovers-at-50b",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "id": "techcrunch-ai-openai-seeks-to-dismiss-school-shooting-lawsuits-as-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "sourceName": "TechCrunch AI",
-      "score": 8.3,
-      "tags": [
-        "Model",
-        "Business"
-      ],
-      "publishedAt": "2026-12-05T00:14:47.000Z"
-    },
-    {
-      "id": "mit-technology-review-here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "sourceName": "MIT Technology Review",
       "score": 8.1,
       "tags": [
+        "Model",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-07T15:47:33.000Z"
+    },
+    {
+      "id": "the-decoder-burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-they-ll-face-lawsuits-if-they-can-t-keep-their-models-in-check",
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security....",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "sourceName": "The Decoder",
+      "score": 8,
+      "tags": [
+        "Model",
+        "Agent AI",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-07T15:37:59.000Z"
+    },
+    {
+      "id": "techcrunch-ai-cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "sourceName": "TechCrunch AI",
+      "score": 8,
+      "tags": [
+        "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-12-04T10:00:00.000Z"
+      "publishedAt": "2026-12-07T14:00:00.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-azure-horizondb-reaches-general-availability-with-vector-search-and-ai-functions-inside-postgresq",
-      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
-      "summary": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.1,
-      "tags": [
-        "Hot News"
-      ],
-      "publishedAt": "2026-12-04T08:13:00.000Z"
-    },
-    {
-      "id": "openai-news-expanding-ai-access-for-california-s-public-servants",
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "sourceName": "OpenAI News",
-      "score": 7.8,
-      "tags": [
-        "Model",
-        "Business"
-      ],
-      "publishedAt": "2026-12-04T16:00:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-aws-introduces-greenlight-to-draft-and-formally-verify-policies-for-ai-agents",
-      "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
-      "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
-      "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 7.6,
-      "tags": [
-        "Agent AI"
-      ],
-      "publishedAt": "2026-12-04T10:33:00.000Z"
-    },
-    {
-      "id": "openai-news-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptography",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "sourceName": "OpenAI News",
-      "score": 7.5,
+      "id": "mit-technology-review-the-download-openai-s-chief-scientist-has-an-ai-slowdown-plan",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "sourceName": "MIT Technology Review",
+      "score": 7.7,
       "tags": [
         "AI"
       ],
-      "publishedAt": "2026-12-05T09:00:00.000Z"
+      "publishedAt": "2026-12-07T13:10:00.000Z"
     }
   ]
 }
