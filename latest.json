@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T07:10:27.107Z",
-  "latestPublishedAt": "2026-12-07T21:23:35.000Z",
-  "newItemCount": 10,
-  "dateKey": "2026-12-08",
+  "generatedAt": "2026-12-09T05:56:49.719Z",
+  "latestPublishedAt": "2026-12-08T23:06:51.000Z",
+  "newItemCount": 9,
+  "dateKey": "2026-12-09",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 229,
+  "totalCount": 234,
   "items": [
     {
       "id": "infoq-ai-ml-data-engineering-openai-builds-llm-based-ad-stack-for-chatgpt-reaching-1b-revenue-run-rate",
@@ -25,18 +25,113 @@
       "publishedAt": "2026-12-07T14:31:00.000Z"
     },
     {
-      "id": "techcrunch-ai-openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-an-immediate-threat",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "id": "techcrunch-ai-microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "sourceName": "TechCrunch AI",
+      "score": 9.5,
+      "tags": [
+        "Model",
+        "Agent AI",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-08T23:06:51.000Z"
+    },
+    {
+      "id": "the-decoder-anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+      "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research....",
+      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+      "sourceName": "The Decoder",
+      "score": 9.5,
+      "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-08T21:03:07.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-gemini-decisions-api-answers-questions-on-multimodal-inputs-in-milliseconds-without-generating-text",
+      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+      "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added. By Hien Luu",
+      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 9.4,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-08T20:49:00.000Z"
+    },
+    {
+      "id": "openai-news-scaling-a-coordinated-response-to-critical-vulnerabilities",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "sourceName": "OpenAI News",
+      "score": 9.4,
+      "tags": [
+        "Hot News",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-08T18:00:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
       "sourceName": "TechCrunch AI",
       "score": 9.3,
       "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-08T19:45:07.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-amazon-releases-ergo-a-1-1t-parameter-open-weight-agentic-model",
+      "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+      "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford",
+      "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 9.1,
+      "tags": [
         "Hot News",
+        "Model",
+        "Agent AI",
+        "Research"
+      ],
+      "publishedAt": "2026-12-08T15:00:00.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-amazon-api-gateway-adds-api-portal-to-discover-apis-and-ai-endpoints",
+      "title": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+      "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 9,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-08T09:14:00.000Z"
+    },
+    {
+      "id": "the-decoder-ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros",
+      "title": "AI systems raise more money and collect more signatures than seasoned pros",
+      "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge came down to speed....",
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+      "sourceName": "The Decoder",
+      "score": 8.8,
+      "tags": [
+        "Model",
         "Research",
         "Policy"
       ],
-      "publishedAt": "2026-12-05T20:22:40.000Z"
+      "publishedAt": "2026-12-08T12:07:50.000Z"
     },
     {
       "id": "techcrunch-ai-nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
@@ -65,109 +160,16 @@
       "publishedAt": "2026-12-07T18:34:50.000Z"
     },
     {
-      "id": "the-decoder-us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internet-s-encryption",
-      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
-      "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do not affect quantum-resistant standards....",
-      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-      "sourceName": "The Decoder",
-      "score": 8.5,
+      "id": "openai-news-millennium-expands-access-to-openai-models-and-expertise",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "sourceName": "OpenAI News",
+      "score": 8.6,
       "tags": [
-        "Research"
-      ],
-      "publishedAt": "2026-12-07T09:37:20.000Z"
-    },
-    {
-      "id": "the-decoder-anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules",
-      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-      "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules appeared first on The Decoder .",
-      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
-      "sourceName": "The Decoder",
-      "score": 8.4,
-      "tags": [
-        "Policy"
-      ],
-      "publishedAt": "2026-12-07T16:09:36.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-aws-relaunches-amplify-as-a-full-stack-platform-with-postgres-and-agent-driven-deploys",
-      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
-      "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.3,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Agent AI",
-        "Infra"
-      ],
-      "publishedAt": "2026-12-07T07:51:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlights",
-      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
-      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.3,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Agent AI"
-      ],
-      "publishedAt": "2026-12-06T20:07:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-openai-seeks-to-dismiss-school-shooting-lawsuits-as-judge-rejects-bid-to-seal-chatgpt-conversations",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.1,
-      "tags": [
-        "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-07T15:47:33.000Z"
-    },
-    {
-      "id": "the-decoder-burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-they-ll-face-lawsuits-if-they-can-t-keep-their-models-in-check",
-      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security....",
-      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-      "sourceName": "The Decoder",
-      "score": 8,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-07T15:37:59.000Z"
-    },
-    {
-      "id": "techcrunch-ai-cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "sourceName": "TechCrunch AI",
-      "score": 8,
-      "tags": [
-        "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-12-07T14:00:00.000Z"
-    },
-    {
-      "id": "mit-technology-review-the-download-openai-s-chief-scientist-has-an-ai-slowdown-plan",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "sourceName": "MIT Technology Review",
-      "score": 7.7,
-      "tags": [
-        "AI"
-      ],
-      "publishedAt": "2026-12-07T13:10:00.000Z"
+      "publishedAt": "2026-12-08T05:00:00.000Z"
     }
   ]
 }
