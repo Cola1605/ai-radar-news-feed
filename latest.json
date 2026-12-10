@@ -1,13 +1,42 @@
 {
-  "generatedAt": "2026-12-09T05:56:49.719Z",
-  "latestPublishedAt": "2026-12-08T23:06:51.000Z",
-  "newItemCount": 9,
-  "dateKey": "2026-12-09",
+  "generatedAt": "2026-12-10T09:48:53.312Z",
+  "latestPublishedAt": "2026-12-10T09:27:12.000Z",
+  "newItemCount": 6,
+  "dateKey": "2026-12-10",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 234,
+  "totalCount": 217,
   "items": [
+    {
+      "id": "the-decoder-anthropic-s-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem....",
+      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-10T09:27:12.000Z"
+    },
+    {
+      "id": "the-decoder-google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+      "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates appeared first on The Decoder .",
+      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-09T17:59:47.000Z"
+    },
     {
       "id": "infoq-ai-ml-data-engineering-openai-builds-llm-based-ad-stack-for-chatgpt-reaching-1b-revenue-run-rate",
       "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
@@ -25,8 +54,21 @@
       "publishedAt": "2026-12-07T14:31:00.000Z"
     },
     {
-      "id": "techcrunch-ai-microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "id": "mit-technology-review-a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-it-s-on-track",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "sourceName": "MIT Technology Review",
+      "score": 9.6,
+      "tags": [
+        "Hot News",
+        "Research"
+      ],
+      "publishedAt": "2026-12-09T14:54:05.000Z"
+    },
+    {
+      "id": "techcrunch-ai-microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-out-of-human-control",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "sourceName": "TechCrunch AI",
@@ -78,19 +120,6 @@
       "publishedAt": "2026-12-08T18:00:00.000Z"
     },
     {
-      "id": "techcrunch-ai-anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "sourceName": "TechCrunch AI",
-      "score": 9.3,
-      "tags": [
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-12-08T19:45:07.000Z"
-    },
-    {
       "id": "infoq-ai-ml-data-engineering-amazon-releases-ergo-a-1-1t-parameter-open-weight-agentic-model",
       "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
       "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford",
@@ -106,70 +135,42 @@
       "publishedAt": "2026-12-08T15:00:00.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-amazon-api-gateway-adds-api-portal-to-discover-apis-and-ai-endpoints",
-      "title": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
-      "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 9,
+      "id": "techcrunch-ai-google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.9,
       "tags": [
         "Hot News",
-        "Model",
-        "Policy"
+        "Model"
       ],
-      "publishedAt": "2026-12-08T09:14:00.000Z"
+      "publishedAt": "2026-12-09T14:30:00.000Z"
     },
     {
-      "id": "the-decoder-ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros",
-      "title": "AI systems raise more money and collect more signatures than seasoned pros",
-      "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge came down to speed....",
-      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+      "id": "the-decoder-openai-says-its-internal-model-s-compute-driven-jump-unlocks-exciting-frontier-capabilities",
+      "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+      "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52....",
+      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
       "sourceName": "The Decoder",
-      "score": 8.8,
-      "tags": [
-        "Model",
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-08T12:07:50.000Z"
-    },
-    {
-      "id": "techcrunch-ai-nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "sourceName": "TechCrunch AI",
       "score": 8.8,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-12-07T21:23:35.000Z"
+      "publishedAt": "2026-12-09T18:51:07.000Z"
     },
     {
-      "id": "the-decoder-cohere-s-transcribe-2-tops-open-weight-speech-recognition-benchmarks",
-      "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-      "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder .",
-      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-      "sourceName": "The Decoder",
+      "id": "openai-news-how-mazda-and-openai-are-rethinking-automotive-design-with-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceName": "OpenAI News",
       "score": 8.8,
       "tags": [
-        "Hot News",
-        "Model",
+        "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-12-07T18:34:50.000Z"
-    },
-    {
-      "id": "openai-news-millennium-expands-access-to-openai-models-and-expertise",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "sourceName": "OpenAI News",
-      "score": 8.6,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-08T05:00:00.000Z"
+      "publishedAt": "2026-12-09T16:00:00.000Z"
     }
   ]
 }
