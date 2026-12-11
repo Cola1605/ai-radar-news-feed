@@ -1,13 +1,41 @@
 {
-  "generatedAt": "2026-12-10T09:48:53.312Z",
-  "latestPublishedAt": "2026-12-10T09:27:12.000Z",
-  "newItemCount": 6,
-  "dateKey": "2026-12-10",
+  "generatedAt": "2026-12-11T10:57:35.075Z",
+  "latestPublishedAt": "2026-12-10T20:55:33.000Z",
+  "newItemCount": 7,
+  "dateKey": "2026-12-11",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 217,
+  "totalCount": 235,
   "items": [
+    {
+      "id": "the-decoder-google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 percent....",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-10T20:55:33.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-anthropic-urges-developers-to-strip-outdated-structure-from-agent-harnesses",
+      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code. By Robert Krzaczyński",
+      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-10T17:59:00.000Z"
+    },
     {
       "id": "the-decoder-anthropic-s-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
       "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
@@ -24,36 +52,6 @@
       "publishedAt": "2026-12-10T09:27:12.000Z"
     },
     {
-      "id": "the-decoder-google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
-      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-      "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates appeared first on The Decoder .",
-      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Agent AI"
-      ],
-      "publishedAt": "2026-12-09T17:59:47.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-openai-builds-llm-based-ad-stack-for-chatgpt-reaching-1b-revenue-run-rate",
-      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
-      "summary": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Leela Kumili",
-      "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Research",
-        "Business",
-        "Infra"
-      ],
-      "publishedAt": "2026-12-07T14:31:00.000Z"
-    },
-    {
       "id": "mit-technology-review-a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-it-s-on-track",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
@@ -67,97 +65,30 @@
       "publishedAt": "2026-12-09T14:54:05.000Z"
     },
     {
-      "id": "techcrunch-ai-microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-out-of-human-control",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "sourceName": "TechCrunch AI",
-      "score": 9.5,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-08T23:06:51.000Z"
-    },
-    {
-      "id": "the-decoder-anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
-      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-      "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research....",
-      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+      "id": "the-decoder-anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Switzerland are still left out for now....",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
       "sourceName": "The Decoder",
-      "score": 9.5,
-      "tags": [
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-12-08T21:03:07.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-gemini-decisions-api-answers-questions-on-multimodal-inputs-in-milliseconds-without-generating-text",
-      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
-      "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added. By Hien Luu",
-      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 9.4,
-      "tags": [
-        "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-08T20:49:00.000Z"
-    },
-    {
-      "id": "openai-news-scaling-a-coordinated-response-to-critical-vulnerabilities",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "sourceName": "OpenAI News",
-      "score": 9.4,
-      "tags": [
-        "Hot News",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-08T18:00:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-amazon-releases-ergo-a-1-1t-parameter-open-weight-agentic-model",
-      "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
-      "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford",
-      "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 9.1,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-08T15:00:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "summary": "Google has launched its own breed of cute little AI helpers.",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "sourceName": "TechCrunch AI",
       "score": 8.9,
       "tags": [
         "Hot News",
-        "Model"
+        "Model",
+        "Agent AI"
       ],
-      "publishedAt": "2026-12-09T14:30:00.000Z"
+      "publishedAt": "2026-12-10T20:20:21.000Z"
     },
     {
-      "id": "the-decoder-openai-says-its-internal-model-s-compute-driven-jump-unlocks-exciting-frontier-capabilities",
-      "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-      "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52....",
-      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "id": "the-decoder-ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics",
+      "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+      "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers....",
+      "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
       "sourceName": "The Decoder",
-      "score": 8.8,
+      "score": 8.9,
       "tags": [
-        "Model"
+        "Hot News"
       ],
-      "publishedAt": "2026-12-09T18:51:07.000Z"
+      "publishedAt": "2026-12-10T11:58:48.000Z"
     },
     {
       "id": "openai-news-how-mazda-and-openai-are-rethinking-automotive-design-with-astra",
@@ -171,6 +102,69 @@
         "Research"
       ],
       "publishedAt": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "id": "openai-news-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-prevent-violence-related-harm",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "sourceName": "OpenAI News",
+      "score": 8.7,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-gemini-decisions-api-answers-questions-on-multimodal-inputs-in-milliseconds-without-generating-text",
+      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+      "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added. By Hien Luu",
+      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 8.7,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-08T20:49:00.000Z"
+    },
+    {
+      "id": "openai-news-scaling-a-coordinated-response-to-critical-vulnerabilities",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "sourceName": "OpenAI News",
+      "score": 8.7,
+      "tags": [
+        "Hot News",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-08T18:00:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-nvidia-has-reduced-ceo-jensen-huang-s-salary-to-1",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.5,
+      "tags": [
+        "Hot News"
+      ],
+      "publishedAt": "2026-12-09T21:48:56.000Z"
+    },
+    {
+      "id": "mit-technology-review-the-download-ai-maps-the-world-and-reverse-game-theory",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "sourceName": "MIT Technology Review",
+      "score": 8.4,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-09T13:10:00.000Z"
     }
   ]
 }
