@@ -1,13 +1,39 @@
 {
-  "generatedAt": "2026-12-11T10:57:35.075Z",
-  "latestPublishedAt": "2026-12-10T20:55:33.000Z",
-  "newItemCount": 7,
-  "dateKey": "2026-12-11",
+  "generatedAt": "2026-12-12T11:16:00.940Z",
+  "latestPublishedAt": "2026-12-11T19:28:21.000Z",
+  "newItemCount": 8,
+  "dateKey": "2026-12-12",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 235,
+  "totalCount": 234,
   "items": [
+    {
+      "id": "openai-news-introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceName": "OpenAI News",
+      "score": 9.7,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "id": "the-decoder-anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold",
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "summary": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretraining for its next flagship model....",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Model",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-11T12:29:30.000Z"
+    },
     {
       "id": "the-decoder-google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
       "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
@@ -37,19 +63,31 @@
       "publishedAt": "2026-12-10T17:59:00.000Z"
     },
     {
-      "id": "the-decoder-anthropic-s-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
-      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem....",
-      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+      "id": "the-decoder-nearly-every-scenario-in-anthropic-s-new-paper-ends-in-an-ai-explosion-by-2029",
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself....",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
       "sourceName": "The Decoder",
-      "score": 9.7,
+      "score": 9.5,
+      "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-11T19:28:21.000Z"
+    },
+    {
+      "id": "the-decoder-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code",
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself....",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "sourceName": "The Decoder",
+      "score": 9.2,
       "tags": [
         "Hot News",
         "Model",
-        "Research",
-        "Policy"
+        "Research"
       ],
-      "publishedAt": "2026-12-10T09:27:12.000Z"
+      "publishedAt": "2026-12-11T17:47:29.000Z"
     },
     {
       "id": "mit-technology-review-a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-it-s-on-track",
@@ -57,7 +95,7 @@
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "sourceName": "MIT Technology Review",
-      "score": 9.6,
+      "score": 8.9,
       "tags": [
         "Hot News",
         "Research"
@@ -65,30 +103,18 @@
       "publishedAt": "2026-12-09T14:54:05.000Z"
     },
     {
-      "id": "the-decoder-anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Switzerland are still left out for now....",
-      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "sourceName": "The Decoder",
-      "score": 8.9,
+      "id": "techcrunch-ai-sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.8,
       "tags": [
-        "Hot News",
         "Model",
-        "Agent AI"
+        "Research",
+        "Policy"
       ],
-      "publishedAt": "2026-12-10T20:20:21.000Z"
-    },
-    {
-      "id": "the-decoder-ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics",
-      "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
-      "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers....",
-      "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-      "sourceName": "The Decoder",
-      "score": 8.9,
-      "tags": [
-        "Hot News"
-      ],
-      "publishedAt": "2026-12-10T11:58:48.000Z"
+      "publishedAt": "2026-12-11T16:05:06.000Z"
     },
     {
       "id": "openai-news-how-mazda-and-openai-are-rethinking-automotive-design-with-astra",
@@ -96,7 +122,7 @@
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "sourceName": "OpenAI News",
-      "score": 8.8,
+      "score": 8.1,
       "tags": [
         "Agent AI",
         "Research"
@@ -104,67 +130,42 @@
       "publishedAt": "2026-12-09T16:00:00.000Z"
     },
     {
-      "id": "openai-news-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-prevent-violence-related-harm",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "sourceName": "OpenAI News",
-      "score": 8.7,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-09T18:00:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-gemini-decisions-api-answers-questions-on-multimodal-inputs-in-milliseconds-without-generating-text",
-      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
-      "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added. By Hien Luu",
-      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "id": "infoq-ai-ml-data-engineering-gitlab-19-6-expands-agentic-development-with-greater-ai-governance-and-automated-security",
+      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+      "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.7,
+      "score": 8,
       "tags": [
         "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-08T20:49:00.000Z"
-    },
-    {
-      "id": "openai-news-scaling-a-coordinated-response-to-critical-vulnerabilities",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "sourceName": "OpenAI News",
-      "score": 8.7,
-      "tags": [
-        "Hot News",
+        "Agent AI",
         "Policy"
       ],
-      "publishedAt": "2026-12-08T18:00:00.000Z"
+      "publishedAt": "2026-12-11T12:00:00.000Z"
     },
     {
-      "id": "techcrunch-ai-nvidia-has-reduced-ceo-jensen-huang-s-salary-to-1",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.5,
+      "id": "google-deepmind-accurate-robust-transcription-for-real-world-audio",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "Tin AI từ Google DeepMind về \"Accurate, robust transcription for real-world audio\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "sourceName": "Google DeepMind",
+      "score": 8,
       "tags": [
-        "Hot News"
+        "AI"
       ],
-      "publishedAt": "2026-12-09T21:48:56.000Z"
+      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
-      "id": "mit-technology-review-the-download-ai-maps-the-world-and-reverse-game-theory",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "sourceName": "MIT Technology Review",
-      "score": 8.4,
+      "id": "openai-news-honoring-human-rights-defenders",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "sourceName": "OpenAI News",
+      "score": 8,
       "tags": [
-        "Hot News",
-        "Model"
+        "AI"
       ],
-      "publishedAt": "2026-12-09T13:10:00.000Z"
+      "publishedAt": "2026-12-10T14:00:00.000Z"
     }
   ]
 }
