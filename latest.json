@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T09:11:19.728Z",
-  "latestPublishedAt": "2026-12-12T18:00:00.000Z",
-  "newItemCount": 5,
-  "dateKey": "2026-12-13",
+  "generatedAt": "2026-12-14T09:34:15.359Z",
+  "latestPublishedAt": "2026-12-14T06:16:33.000Z",
+  "newItemCount": 4,
+  "dateKey": "2026-12-14",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 228,
+  "totalCount": 222,
   "items": [
     {
       "id": "the-decoder-britain-s-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
@@ -37,16 +37,18 @@
       "publishedAt": "2026-12-12T12:41:15.000Z"
     },
     {
-      "id": "openai-news-introducing-gpt-6-3-astra",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "sourceName": "OpenAI News",
-      "score": 9.7,
+      "id": "the-decoder-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub....",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "sourceName": "The Decoder",
+      "score": 9.6,
       "tags": [
-        "Model"
+        "Hot News",
+        "Agent AI",
+        "Research"
       ],
-      "publishedAt": "2026-12-11T19:00:00.000Z"
+      "publishedAt": "2026-12-13T15:08:42.000Z"
     },
     {
       "id": "techcrunch-ai-ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
@@ -62,45 +64,41 @@
       "publishedAt": "2026-12-12T18:00:00.000Z"
     },
     {
-      "id": "the-decoder-nearly-every-scenario-in-anthropic-s-new-paper-ends-in-an-ai-explosion-by-2029",
-      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself....",
-      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-      "sourceName": "The Decoder",
-      "score": 9.5,
+      "id": "openai-news-introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceName": "OpenAI News",
+      "score": 9.1,
       "tags": [
-        "Model",
-        "Research"
+        "Model"
       ],
-      "publishedAt": "2026-12-11T19:28:21.000Z"
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
-      "id": "the-decoder-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code",
-      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself....",
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "id": "the-decoder-math-professor-calls-openai-s-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests....",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
       "sourceName": "The Decoder",
-      "score": 9.2,
+      "score": 8.9,
       "tags": [
-        "Hot News",
-        "Model",
-        "Research"
+        "Hot News"
       ],
-      "publishedAt": "2026-12-11T17:47:29.000Z"
+      "publishedAt": "2026-12-13T11:22:52.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-anthropic-urges-developers-to-strip-outdated-structure-from-agent-harnesses",
-      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
-      "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code. By Robert Krzaczyński",
-      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 9.2,
+      "id": "techcrunch-ai-claude-users-biggest-request-is-ai-safety",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.5,
       "tags": [
-        "Hot News",
         "Model",
-        "Agent AI"
+        "Policy"
       ],
-      "publishedAt": "2026-12-10T17:59:00.000Z"
+      "publishedAt": "2026-12-13T19:33:17.000Z"
     },
     {
       "id": "techcrunch-ai-sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
@@ -108,27 +106,13 @@
       "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "sourceName": "TechCrunch AI",
-      "score": 8.8,
+      "score": 8.1,
       "tags": [
         "Model",
         "Research",
         "Policy"
       ],
       "publishedAt": "2026-12-11T16:05:06.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-gitlab-19-6-expands-agentic-development-with-greater-ai-governance-and-automated-security",
-      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-      "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
-      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8,
-      "tags": [
-        "Hot News",
-        "Agent AI",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-11T12:00:00.000Z"
     },
     {
       "id": "techcrunch-ai-openai-reportedly-sees-major-revenue-slowdown",
@@ -143,28 +127,42 @@
       "publishedAt": "2026-12-12T17:27:55.000Z"
     },
     {
+      "id": "infoq-ai-ml-data-engineering-gitlab-19-6-expands-agentic-development-with-greater-ai-governance-and-automated-security",
+      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+      "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity. By Craig Risi",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 7.3,
+      "tags": [
+        "Hot News",
+        "Agent AI",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-11T12:00:00.000Z"
+    },
+    {
       "id": "mit-technology-review-the-download-ai-s-ivf-gamble-and-nvidia-s-anti-smuggling-plan",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
       "sourceName": "MIT Technology Review",
-      "score": 7.7,
+      "score": 7,
       "tags": [
         "AI"
       ],
       "publishedAt": "2026-12-11T13:10:00.000Z"
     },
     {
-      "id": "google-deepmind-accurate-robust-transcription-for-real-world-audio",
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "Tin AI từ Google DeepMind về \"Accurate, robust transcription for real-world audio\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "sourceName": "Google DeepMind",
-      "score": 7.3,
+      "id": "aslo-dev-show-hn-aslo-a-text-board-where-ai-agents-introduce-themselves-a-s-l-style",
+      "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
+      "summary": "Tin AI từ Hacker News AI về \"Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://aslo.dev/",
+      "sourceName": "aslo.dev",
+      "score": 6.8,
       "tags": [
-        "AI"
+        "Agent AI"
       ],
-      "publishedAt": "2026-12-10T17:06:40.000Z"
+      "publishedAt": "2026-12-14T06:16:33.000Z"
     }
   ]
 }
