@@ -1,54 +1,107 @@
 {
-  "generatedAt": "2026-12-14T09:34:15.359Z",
-  "latestPublishedAt": "2026-12-14T06:16:33.000Z",
-  "newItemCount": 4,
-  "dateKey": "2026-12-14",
+  "generatedAt": "2026-12-15T15:30:33.544Z",
+  "latestPublishedAt": "2026-12-15T13:13:57.000Z",
+  "newItemCount": 10,
+  "dateKey": "2026-12-15",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 222,
+  "totalCount": 230,
   "items": [
     {
-      "id": "the-decoder-britain-s-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
-      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe....",
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
+      "id": "openai-news-is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "sourceName": "OpenAI News",
+      "score": 9,
       "tags": [
-        "Hot News",
         "Model",
+        "Agent AI",
         "Research",
         "Policy"
       ],
-      "publishedAt": "2026-12-12T17:18:55.000Z"
+      "publishedAt": "2026-12-14T18:00:00.000Z"
     },
     {
-      "id": "the-decoder-molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
-      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller....",
-      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "id": "the-decoder-claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus",
+      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+      "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
+      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
       "sourceName": "The Decoder",
-      "score": 9.7,
+      "score": 8.9,
+      "tags": [
+        "Model",
+        "Business"
+      ],
+      "publishedAt": "2026-12-15T13:13:57.000Z"
+    },
+    {
+      "id": "the-decoder-openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "sourceName": "The Decoder",
+      "score": 8.9,
       "tags": [
         "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-12-12T12:41:15.000Z"
+      "publishedAt": "2026-12-14T20:08:32.000Z"
     },
     {
-      "id": "the-decoder-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
-      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub....",
-      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "id": "the-decoder-google-s-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
+      "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+      "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages....",
+      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
       "sourceName": "The Decoder",
-      "score": 9.6,
+      "score": 8.9,
       "tags": [
         "Hot News",
-        "Agent AI",
-        "Research"
+        "Model",
+        "Agent AI"
       ],
-      "publishedAt": "2026-12-13T15:08:42.000Z"
+      "publishedAt": "2026-12-14T18:52:49.000Z"
+    },
+    {
+      "id": "techcrunch-ai-google-s-new-gemini-agent-takes-on-muse-and-instinct",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.9,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "the-decoder-openai-is-folding-chatgpt-s-work-agent-mode-into-regular-chat",
+      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+      "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance....",
+      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "sourceName": "The Decoder",
+      "score": 8.8,
+      "tags": [
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-14T19:48:19.000Z"
+    },
+    {
+      "id": "openai-news-preserving-human-understanding-in-the-age-of-superintelligence",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "sourceName": "OpenAI News",
+      "score": 8.8,
+      "tags": [
+        "Research",
+        "Infra"
+      ],
+      "publishedAt": "2026-12-14T12:00:00.000Z"
     },
     {
       "id": "techcrunch-ai-ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
@@ -56,36 +109,12 @@
       "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "sourceName": "TechCrunch AI",
-      "score": 9.5,
+      "score": 8.8,
       "tags": [
         "Model",
         "Policy"
       ],
       "publishedAt": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "id": "openai-news-introducing-gpt-6-3-astra",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "sourceName": "OpenAI News",
-      "score": 9.1,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "id": "the-decoder-math-professor-calls-openai-s-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
-      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests....",
-      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-      "sourceName": "The Decoder",
-      "score": 8.9,
-      "tags": [
-        "Hot News"
-      ],
-      "publishedAt": "2026-12-13T11:22:52.000Z"
     },
     {
       "id": "techcrunch-ai-claude-users-biggest-request-is-ai-safety",
@@ -101,68 +130,42 @@
       "publishedAt": "2026-12-13T19:33:17.000Z"
     },
     {
-      "id": "techcrunch-ai-sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "id": "techcrunch-ai-openai-s-skydive-offers-high-speed-voice-controlled-computer-use",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "sourceName": "TechCrunch AI",
+      "score": 8.4,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-14T19:38:11.000Z"
+    },
+    {
+      "id": "openai-news-ai-use-is-accelerating-so-is-the-gap-between-companies",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "sourceName": "OpenAI News",
       "score": 8.1,
       "tags": [
         "Model",
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-11T16:05:06.000Z"
-    },
-    {
-      "id": "techcrunch-ai-openai-reportedly-sees-major-revenue-slowdown",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "sourceName": "TechCrunch AI",
-      "score": 7.9,
-      "tags": [
+        "Agent AI",
         "Business"
       ],
-      "publishedAt": "2026-12-12T17:27:55.000Z"
+      "publishedAt": "2026-12-15T06:00:00.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-gitlab-19-6-expands-agentic-development-with-greater-ai-governance-and-automated-security",
-      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-      "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity. By Craig Risi",
-      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 7.3,
-      "tags": [
-        "Hot News",
-        "Agent AI",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-11T12:00:00.000Z"
-    },
-    {
-      "id": "mit-technology-review-the-download-ai-s-ivf-gamble-and-nvidia-s-anti-smuggling-plan",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "sourceName": "MIT Technology Review",
-      "score": 7,
+      "id": "openai-news-openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "sourceName": "OpenAI News",
+      "score": 7.5,
       "tags": [
         "AI"
       ],
-      "publishedAt": "2026-12-11T13:10:00.000Z"
-    },
-    {
-      "id": "aslo-dev-show-hn-aslo-a-text-board-where-ai-agents-introduce-themselves-a-s-l-style",
-      "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
-      "summary": "Tin AI từ Hacker News AI về \"Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://aslo.dev/",
-      "sourceName": "aslo.dev",
-      "score": 6.8,
-      "tags": [
-        "Agent AI"
-      ],
-      "publishedAt": "2026-12-14T06:16:33.000Z"
+      "publishedAt": "2026-12-14T20:00:00.000Z"
     }
   ]
 }
