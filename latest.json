@@ -1,90 +1,107 @@
 {
-  "generatedAt": "2026-12-18T00:50:08.968Z",
-  "latestPublishedAt": "2026-12-17T18:39:41.000Z",
-  "newItemCount": 8,
-  "dateKey": "2026-12-18",
+  "generatedAt": "2026-12-19T00:44:19.602Z",
+  "latestPublishedAt": "2026-12-18T20:48:26.000Z",
+  "newItemCount": 11,
+  "dateKey": "2026-12-19",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 236,
+  "totalCount": 240,
   "items": [
     {
-      "id": "the-decoder-arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry",
-      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027....",
-      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "id": "techcrunch-ai-anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "sourceName": "TechCrunch AI",
+      "score": 9.7,
+      "tags": [
+        "Model",
+        "Research",
+        "Policy",
+        "Business"
+      ],
+      "publishedAt": "2026-12-18T20:48:26.000Z"
+    },
+    {
+      "id": "the-decoder-google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
       "sourceName": "The Decoder",
       "score": 9.7,
       "tags": [
         "Hot News",
         "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-18T18:34:29.000Z"
+    },
+    {
+      "id": "the-decoder-perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents",
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-18T10:39:24.000Z"
+    },
+    {
+      "id": "the-decoder-mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google....",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "sourceName": "The Decoder",
+      "score": 9.5,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-18T11:49:29.000Z"
+    },
+    {
+      "id": "the-decoder-personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
+      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+      "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting....",
+      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "sourceName": "The Decoder",
+      "score": 8.8,
+      "tags": [
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-18T13:22:46.000Z"
+    },
+    {
+      "id": "openai-news-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "sourceName": "OpenAI News",
+      "score": 8.8,
+      "tags": [
         "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-12-17T17:41:20.000Z"
+      "publishedAt": "2026-12-18T11:30:00.000Z"
     },
     {
-      "id": "the-decoder-ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records",
-      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-      "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in a single hour, a task that would be nearly impossible to do by hand....",
-      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-      "sourceName": "The Decoder",
-      "score": 9.5,
+      "id": "openai-news-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "sourceName": "OpenAI News",
+      "score": 8.8,
       "tags": [
         "Model",
         "Research"
       ],
-      "publishedAt": "2026-12-17T15:19:58.000Z"
-    },
-    {
-      "id": "the-decoder-openai-s-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues",
-      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-      "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass-market smartphone successor is giving way to the less glamorous realities of enterprise sales....",
-      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-      "sourceName": "The Decoder",
-      "score": 9.4,
-      "tags": [
-        "Hot News",
-        "Business"
-      ],
-      "publishedAt": "2026-12-17T16:53:32.000Z"
-    },
-    {
-      "id": "techcrunch-ai-former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "sourceName": "TechCrunch AI",
-      "score": 9.3,
-      "tags": [
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-17T00:21:58.000Z"
-    },
-    {
-      "id": "google-deepmind-pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Tin AI từ Google DeepMind về \"Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "sourceName": "Google DeepMind",
-      "score": 9,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "id": "google-deepmind-advancing-frontier-cyber-defense-with-gemini-titanium",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Tin AI từ Google DeepMind về \"Advancing frontier cyber defense with Gemini Titanium\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "sourceName": "Google DeepMind",
-      "score": 9,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-16T16:00:35.000Z"
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
       "id": "techcrunch-ai-frontier-labs-aren-t-opening-up-ai-chatbots-for-user-safety-testing",
@@ -101,74 +118,55 @@
       "publishedAt": "2026-12-17T15:21:16.000Z"
     },
     {
-      "id": "techcrunch-ai-google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.8,
+      "id": "openai-news-introducing-gpt-live-1-2-with-full-duplex-video",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "sourceName": "OpenAI News",
+      "score": 8.7,
       "tags": [
-        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "id": "google-research-mathematical-proof-discovery-with-gemini",
+      "title": "Mathematical proof discovery with Gemini",
+      "summary": "Tin AI từ Google Research về \"Mathematical proof discovery with Gemini\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "sourceName": "Google Research",
+      "score": 8.6,
+      "tags": [
         "Model",
         "Research"
       ],
-      "publishedAt": "2026-12-16T22:01:11.000Z"
+      "publishedAt": "2026-12-18T19:40:00.000Z"
     },
     {
-      "id": "the-decoder-anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses",
-      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-      "summary": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long....",
-      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-      "sourceName": "The Decoder",
-      "score": 8.5,
+      "id": "openai-news-from-better-models-to-faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "sourceName": "OpenAI News",
+      "score": 8.6,
       "tags": [
         "Model",
-        "Agent AI",
-        "Research"
+        "Infra"
       ],
-      "publishedAt": "2026-12-17T18:39:41.000Z"
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
-      "id": "techcrunch-ai-mistral-takes-aim-at-china-s-open-ai-dominance-with-two-new-models",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "id": "techcrunch-ai-thinking-machines-launches-its-real-time-ai-model-in-limited-preview",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "sourceName": "TechCrunch AI",
       "score": 8.5,
       "tags": [
         "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-12-17T18:29:37.000Z"
-    },
-    {
-      "id": "mit-technology-review-making-data-security-an-advantage-in-the-ai-era",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "sourceName": "MIT Technology Review",
-      "score": 8.5,
-      "tags": [
-        "Model",
-        "Policy",
-        "Business"
-      ],
-      "publishedAt": "2026-12-16T13:00:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-presentation-reliable-retrieval-for-production-ai-systems",
-      "title": "Presentation: Reliable Retrieval for Production AI Systems",
-      "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance. By Lan Chu",
-      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.5,
-      "tags": [
-        "Agent AI",
-        "Research",
-        "Business",
-        "Infra"
-      ],
-      "publishedAt": "2026-12-16T11:00:00.000Z"
+      "publishedAt": "2026-12-18T01:32:25.000Z"
     }
   ]
 }
