@@ -1,13 +1,71 @@
 {
-  "generatedAt": "2026-12-19T00:44:19.602Z",
-  "latestPublishedAt": "2026-12-18T20:48:26.000Z",
-  "newItemCount": 11,
-  "dateKey": "2026-12-19",
+  "generatedAt": "2026-12-19T23:55:51.417Z",
+  "latestPublishedAt": "2026-12-19T23:03:32.000Z",
+  "newItemCount": 6,
+  "dateKey": "2026-12-20",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 240,
+  "totalCount": 238,
   "items": [
+    {
+      "id": "the-decoder-anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use....",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-19T14:17:14.000Z"
+    },
+    {
+      "id": "the-decoder-former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race",
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews....",
+      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-19T12:31:48.000Z"
+    },
+    {
+      "id": "the-decoder-anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs",
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety....",
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Model",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-19T12:04:45.000Z"
+    },
+    {
+      "id": "the-decoder-google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai",
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI....",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Model",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-19T11:09:35.000Z"
+    },
     {
       "id": "techcrunch-ai-anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -24,58 +82,17 @@
       "publishedAt": "2026-12-18T20:48:26.000Z"
     },
     {
-      "id": "the-decoder-google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
-      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
+      "id": "techcrunch-ai-is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "sourceName": "TechCrunch AI",
+      "score": 9.3,
       "tags": [
-        "Hot News",
-        "Model",
-        "Agent AI"
+        "Research",
+        "Policy"
       ],
-      "publishedAt": "2026-12-18T18:34:29.000Z"
-    },
-    {
-      "id": "the-decoder-perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents",
-      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
-      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Agent AI"
-      ],
-      "publishedAt": "2026-12-18T10:39:24.000Z"
-    },
-    {
-      "id": "the-decoder-mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china",
-      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google....",
-      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-      "sourceName": "The Decoder",
-      "score": 9.5,
-      "tags": [
-        "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-18T11:49:29.000Z"
-    },
-    {
-      "id": "the-decoder-personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting....",
-      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "sourceName": "The Decoder",
-      "score": 8.8,
-      "tags": [
-        "Model",
-        "Agent AI"
-      ],
-      "publishedAt": "2026-12-18T13:22:46.000Z"
+      "publishedAt": "2026-12-19T20:05:57.000Z"
     },
     {
       "id": "openai-news-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research",
@@ -104,20 +121,6 @@
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
-      "id": "techcrunch-ai-frontier-labs-aren-t-opening-up-ai-chatbots-for-user-safety-testing",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.8,
-      "tags": [
-        "Model",
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-17T15:21:16.000Z"
-    },
-    {
       "id": "openai-news-introducing-gpt-live-1-2-with-full-duplex-video",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
@@ -128,6 +131,20 @@
         "Model"
       ],
       "publishedAt": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "id": "news-ycombinator-com-ask-hn-how-do-you-responsibly-submit-a-paper-co-written-by-ai",
+      "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
+      "summary": "Hello HN! I may have made a modest advancement to an open problem in math. I am not a mathamatician or even an academic. I did this mainly for fun and curiosity with an AI model by using lateral thinking, ablation tests, and deductions from other problems in other fields I understand better. I would like to release my findings but the current state of how to do this in the right way seems to be in flux....",
+      "url": "https://news.ycombinator.com/item?id=50971229",
+      "sourceName": "news.ycombinator.com",
+      "score": 8.6,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-19T23:03:32.000Z"
     },
     {
       "id": "google-research-mathematical-proof-discovery-with-gemini",
@@ -154,19 +171,6 @@
         "Infra"
       ],
       "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-thinking-machines-launches-its-real-time-ai-model-in-limited-preview",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.5,
-      "tags": [
-        "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-18T01:32:25.000Z"
     }
   ]
 }
