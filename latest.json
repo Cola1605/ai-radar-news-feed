@@ -1,80 +1,160 @@
 {
-  "generatedAt": "2026-12-21T00:32:13.053Z",
-  "latestPublishedAt": "2026-12-20T18:00:00.000Z",
-  "newItemCount": 7,
-  "dateKey": "2026-12-21",
+  "generatedAt": "2026-12-22T02:45:46.583Z",
+  "latestPublishedAt": "2026-12-21T21:35:40.000Z",
+  "newItemCount": 11,
+  "dateKey": "2026-12-22",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 227,
+  "totalCount": 228,
   "items": [
     {
-      "id": "the-decoder-microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense",
-      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-      "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers....",
-      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "id": "techcrunch-ai-openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "sourceName": "TechCrunch AI",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Policy",
+        "Business"
+      ],
+      "publishedAt": "2026-12-21T21:35:40.000Z"
+    },
+    {
+      "id": "the-decoder-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down....",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
       "sourceName": "The Decoder",
       "score": 9.7,
       "tags": [
         "Hot News",
         "Model",
-        "Policy"
+        "Agent AI"
       ],
-      "publishedAt": "2026-12-20T16:38:16.000Z"
+      "publishedAt": "2026-12-21T21:06:47.000Z"
     },
     {
-      "id": "the-decoder-openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
-      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-      "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet....",
-      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "id": "the-decoder-openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models",
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder .",
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
       "sourceName": "The Decoder",
       "score": 9.7,
       "tags": [
         "Hot News",
         "Model"
       ],
-      "publishedAt": "2026-12-20T11:15:08.000Z"
+      "publishedAt": "2026-12-21T19:28:37.000Z"
     },
     {
-      "id": "techcrunch-ai-anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "id": "techcrunch-ai-another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "sourceName": "TechCrunch AI",
       "score": 9.7,
       "tags": [
         "Model",
         "Research",
-        "Policy",
-        "Business"
+        "Policy"
       ],
-      "publishedAt": "2026-12-18T20:48:26.000Z"
+      "publishedAt": "2026-12-21T18:13:37.000Z"
     },
     {
-      "id": "techcrunch-ai-is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "id": "techcrunch-ai-openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "sourceName": "TechCrunch AI",
-      "score": 9.3,
+      "score": 9.7,
       "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-21T18:05:35.000Z"
+    },
+    {
+      "id": "the-decoder-openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners",
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could accelerate AI development across the board and poses significant cybersecurity risks....",
+      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Model",
         "Research",
         "Policy"
       ],
-      "publishedAt": "2026-12-19T20:05:57.000Z"
+      "publishedAt": "2026-12-21T17:38:31.000Z"
     },
     {
-      "id": "the-decoder-openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback loop Anthropic warns about....",
-      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "id": "the-decoder-openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development",
+      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program....",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
       "sourceName": "The Decoder",
-      "score": 8.8,
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-21T17:09:23.000Z"
+    },
+    {
+      "id": "openai-news-introducing-openai-voyager",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://openai.com/index/voyager",
+      "sourceName": "OpenAI News",
+      "score": 9.7,
+      "tags": [
+        "Research"
+      ],
+      "publishedAt": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "id": "openai-news-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "sourceName": "OpenAI News",
+      "score": 9.7,
       "tags": [
         "Model",
-        "Infra"
+        "Research",
+        "Policy"
       ],
-      "publishedAt": "2026-12-20T13:58:05.000Z"
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "sourceName": "TechCrunch AI",
+      "score": 9.6,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-21T19:30:00.000Z"
+    },
+    {
+      "id": "mit-technology-review-why-biologists-sense-an-ai-reckoning-ahead",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "sourceName": "MIT Technology Review",
+      "score": 8.8,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-21T19:26:41.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-copilot-fusion-optimizes-each-turn-of-an-agentic-coding-task-to-reduce-costs",
@@ -89,83 +169,6 @@
         "Infra"
       ],
       "publishedAt": "2026-12-20T18:00:00.000Z"
-    },
-    {
-      "id": "the-decoder-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-agents-after-all",
-      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-      "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three times as fast. The researchers say developers should first see how far they can push a single agent....",
-      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-      "sourceName": "The Decoder",
-      "score": 8.5,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-20T13:15:42.000Z"
-    },
-    {
-      "id": "openai-news-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "sourceName": "OpenAI News",
-      "score": 8.1,
-      "tags": [
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-18T11:30:00.000Z"
-    },
-    {
-      "id": "openai-news-introducing-gpt-live-1-2-with-full-duplex-video",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "sourceName": "OpenAI News",
-      "score": 8,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "id": "google-research-mathematical-proof-discovery-with-gemini",
-      "title": "Mathematical proof discovery with Gemini",
-      "summary": "Tin AI từ Google Research về \"Mathematical proof discovery with Gemini\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "sourceName": "Google Research",
-      "score": 7.9,
-      "tags": [
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-12-18T19:40:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-thinking-machines-launches-its-real-time-ai-model-in-limited-preview",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "sourceName": "TechCrunch AI",
-      "score": 7.8,
-      "tags": [
-        "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-18T01:32:25.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-openai-at-qcon-ai-ny-2026-how-ai-reshapes-organizations",
-      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-      "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and Zhou asked engineering leaders to help customer-facing teams keep pace. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 7.7,
-      "tags": [
-        "AI"
-      ],
-      "publishedAt": "2026-12-19T14:17:00.000Z"
     }
   ]
 }
