@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T02:45:46.583Z",
-  "latestPublishedAt": "2026-12-21T21:35:40.000Z",
-  "newItemCount": 11,
-  "dateKey": "2026-12-22",
+  "generatedAt": "2026-12-23T01:30:02.587Z",
+  "latestPublishedAt": "2026-12-22T19:11:10.000Z",
+  "newItemCount": 5,
+  "dateKey": "2026-12-23",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 228,
+  "totalCount": 236,
   "items": [
     {
       "id": "techcrunch-ai-openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
@@ -22,33 +22,6 @@
         "Business"
       ],
       "publishedAt": "2026-12-21T21:35:40.000Z"
-    },
-    {
-      "id": "the-decoder-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-      "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down....",
-      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Agent AI"
-      ],
-      "publishedAt": "2026-12-21T21:06:47.000Z"
-    },
-    {
-      "id": "the-decoder-openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models",
-      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-      "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder .",
-      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-21T19:28:37.000Z"
     },
     {
       "id": "techcrunch-ai-another-ai-employee-leaves-google-over-frontier-pacing-concerns",
@@ -76,33 +49,6 @@
         "Model"
       ],
       "publishedAt": "2026-12-21T18:05:35.000Z"
-    },
-    {
-      "id": "the-decoder-openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners",
-      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-      "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could accelerate AI development across the board and poses significant cybersecurity risks....",
-      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Model",
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-21T17:38:31.000Z"
-    },
-    {
-      "id": "the-decoder-openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development",
-      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
-      "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program....",
-      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-21T17:09:23.000Z"
     },
     {
       "id": "openai-news-introducing-openai-voyager",
@@ -144,6 +90,45 @@
       "publishedAt": "2026-12-21T19:30:00.000Z"
     },
     {
+      "id": "the-decoder-anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company",
+      "title": "Anthropic filters out select training data that could turn Claude against the company",
+      "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans....",
+      "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "sourceName": "The Decoder",
+      "score": 9.5,
+      "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-22T14:47:18.000Z"
+    },
+    {
+      "id": "the-decoder-vibe-hacking-let-gpt-6-2-cyber-crack-a-router-s-firmware-with-almost-no-human-help",
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program....",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "sourceName": "The Decoder",
+      "score": 9,
+      "tags": [
+        "Model",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-22T19:11:10.000Z"
+    },
+    {
+      "id": "the-decoder-how-to-prompt-claude-opus-5-6-according-to-anthropic-s-new-guide",
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "summary": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick....",
+      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "sourceName": "The Decoder",
+      "score": 8.8,
+      "tags": [
+        "Model",
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-22T11:47:55.000Z"
+    },
+    {
       "id": "mit-technology-review-why-biologists-sense-an-ai-reckoning-ahead",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
@@ -157,18 +142,29 @@
       "publishedAt": "2026-12-21T19:26:41.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-copilot-fusion-optimizes-each-turn-of-an-agentic-coding-task-to-reduce-costs",
-      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-      "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "id": "google-deepmind-bringing-real-time-security-oversight-to-ai-agents",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceName": "Google DeepMind",
       "score": 8.7,
       "tags": [
-        "Model",
         "Agent AI",
-        "Infra"
+        "Policy"
       ],
-      "publishedAt": "2026-12-20T18:00:00.000Z"
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
+      "id": "openai-news-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceName": "OpenAI News",
+      "score": 8.6,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     }
   ]
 }
