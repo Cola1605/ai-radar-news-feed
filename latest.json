@@ -1,28 +1,13 @@
 {
-  "generatedAt": "2026-12-24T01:36:27.173Z",
-  "latestPublishedAt": "2026-12-23T18:51:10.000Z",
-  "newItemCount": 4,
-  "dateKey": "2026-12-24",
+  "generatedAt": "2026-12-25T01:29:04.762Z",
+  "latestPublishedAt": "2026-12-24T22:32:42.000Z",
+  "newItemCount": 7,
+  "dateKey": "2026-12-25",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 238,
+  "totalCount": 231,
   "items": [
-    {
-      "id": "techcrunch-ai-openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "sourceName": "TechCrunch AI",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Policy",
-        "Business"
-      ],
-      "publishedAt": "2026-12-21T21:35:40.000Z"
-    },
     {
       "id": "techcrunch-ai-inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -38,56 +23,18 @@
       "publishedAt": "2026-12-23T18:51:10.000Z"
     },
     {
-      "id": "techcrunch-ai-another-ai-employee-leaves-google-over-frontier-pacing-concerns",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "sourceName": "TechCrunch AI",
-      "score": 9.6,
-      "tags": [
-        "Model",
-        "Research",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-21T18:13:37.000Z"
-    },
-    {
-      "id": "the-decoder-anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company",
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans....",
-      "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "id": "the-decoder-gemini-helium-for-cyber-is-google-s-latest-ai-model-for-cyber-defense",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder .",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
       "sourceName": "The Decoder",
       "score": 9.5,
       "tags": [
         "Model",
-        "Research"
+        "Agent AI",
+        "Policy"
       ],
-      "publishedAt": "2026-12-22T14:47:18.000Z"
-    },
-    {
-      "id": "techcrunch-ai-openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "sourceName": "TechCrunch AI",
-      "score": 9.3,
-      "tags": [
-        "Hot News",
-        "Model"
-      ],
-      "publishedAt": "2026-12-21T18:05:35.000Z"
-    },
-    {
-      "id": "openai-news-introducing-openai-voyager",
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://openai.com/index/voyager",
-      "sourceName": "OpenAI News",
-      "score": 9.2,
-      "tags": [
-        "Research"
-      ],
-      "publishedAt": "2026-12-21T14:00:00.000Z"
+      "publishedAt": "2026-12-24T11:46:27.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-article-your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag-evaluations-before-wrong-answers-ship",
@@ -104,42 +51,29 @@
       "publishedAt": "2026-12-23T09:00:00.000Z"
     },
     {
-      "id": "the-decoder-vibe-hacking-let-gpt-6-2-cyber-crack-a-router-s-firmware-with-almost-no-human-help",
-      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program....",
-      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "id": "the-decoder-openai-is-pushing-for-a-federal-agency-to-oversee-the-world-s-most-powerful-ai",
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans....",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
       "sourceName": "The Decoder",
-      "score": 9,
-      "tags": [
-        "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-22T19:11:10.000Z"
-    },
-    {
-      "id": "google-deepmind-bringing-real-time-security-oversight-to-ai-agents",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "sourceName": "Google DeepMind",
-      "score": 8.7,
-      "tags": [
-        "Agent AI",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-22T14:02:46.000Z"
-    },
-    {
-      "id": "openai-news-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "sourceName": "OpenAI News",
-      "score": 8.6,
+      "score": 8.8,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-12-22T19:00:00.000Z"
+      "publishedAt": "2026-12-24T09:55:58.000Z"
+    },
+    {
+      "id": "the-decoder-anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research",
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI....",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "sourceName": "The Decoder",
+      "score": 8.5,
+      "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-24T11:23:16.000Z"
     },
     {
       "id": "the-decoder-coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
@@ -155,17 +89,80 @@
       "publishedAt": "2026-12-23T15:06:09.000Z"
     },
     {
-      "id": "the-decoder-how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses",
-      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone....",
-      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-      "sourceName": "The Decoder",
-      "score": 8.5,
+      "id": "infoq-ai-ml-data-engineering-openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-that-outperforms-its-qwen3-5-4-foundatio",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 8.4,
       "tags": [
-        "Model",
+        "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-12-23T08:35:56.000Z"
+      "publishedAt": "2026-12-24T21:00:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.1,
+      "tags": [
+        "Model",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-23T22:19:38.000Z"
+    },
+    {
+      "id": "openai-news-a-sonnet-for-another-machine",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "sourceName": "OpenAI News",
+      "score": 8,
+      "tags": [
+        "Agent AI",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "id": "google-deepmind-bringing-real-time-security-oversight-to-ai-agents",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceName": "Google DeepMind",
+      "score": 8,
+      "tags": [
+        "Agent AI",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
+      "id": "openai-news-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceName": "OpenAI News",
+      "score": 7.9,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "sourceName": "TechCrunch AI",
+      "score": 7.8,
+      "tags": [
+        "Agent AI"
+      ],
+      "publishedAt": "2026-12-24T22:32:42.000Z"
     }
   ]
 }
