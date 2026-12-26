@@ -1,26 +1,41 @@
 {
-  "generatedAt": "2026-12-25T01:29:04.762Z",
-  "latestPublishedAt": "2026-12-24T22:32:42.000Z",
+  "generatedAt": "2026-12-26T01:25:31.790Z",
+  "latestPublishedAt": "2026-12-26T00:24:43.000Z",
   "newItemCount": 7,
-  "dateKey": "2026-12-25",
+  "dateKey": "2026-12-26",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 231,
+  "totalCount": 225,
   "items": [
     {
-      "id": "techcrunch-ai-inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "sourceName": "TechCrunch AI",
-      "score": 9.6,
+      "id": "the-decoder-flashcua-is-a-fast-open-source-alternative-to-openai-s-skydive-for-computer-use",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive....",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Agent AI",
+        "Research"
+      ],
+      "publishedAt": "2026-12-25T19:35:47.000Z"
+    },
+    {
+      "id": "the-decoder-even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information....",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "sourceName": "The Decoder",
+      "score": 9.5,
       "tags": [
         "Model",
         "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-12-23T18:51:10.000Z"
+      "publishedAt": "2026-12-25T08:00:10.000Z"
     },
     {
       "id": "the-decoder-gemini-helium-for-cyber-is-google-s-latest-ai-model-for-cyber-defense",
@@ -37,60 +52,34 @@
       "publishedAt": "2026-12-24T11:46:27.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-article-your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag-evaluations-before-wrong-answers-ship",
-      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks. By Tejas Kumar",
-      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 9.1,
+      "id": "techcrunch-ai-inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "sourceName": "TechCrunch AI",
+      "score": 8.9,
       "tags": [
-        "Hot News",
         "Model",
+        "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-12-23T09:00:00.000Z"
+      "publishedAt": "2026-12-23T18:51:10.000Z"
     },
     {
-      "id": "the-decoder-openai-is-pushing-for-a-federal-agency-to-oversee-the-world-s-most-powerful-ai",
-      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans....",
-      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "id": "the-decoder-new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder .",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
       "sourceName": "The Decoder",
       "score": 8.8,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-12-24T09:55:58.000Z"
+      "publishedAt": "2026-12-25T09:20:41.000Z"
     },
     {
-      "id": "the-decoder-anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research",
-      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI....",
-      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-      "sourceName": "The Decoder",
-      "score": 8.5,
-      "tags": [
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-12-24T11:23:16.000Z"
-    },
-    {
-      "id": "the-decoder-coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
-      "title": "Coding agents can pause their own work to rewrite the software that runs them",
-      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder .",
-      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "sourceName": "The Decoder",
-      "score": 8.5,
-      "tags": [
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-23T15:06:09.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-that-outperforms-its-qwen3-5-4-foundatio",
-      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "id": "infoq-ai-ml-data-engineering-openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-outperforming-its-qwen3-5-4-foundation",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
       "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
       "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "sourceName": "InfoQ AI/ML/Data Engineering",
@@ -102,55 +91,43 @@
       "publishedAt": "2026-12-24T21:00:00.000Z"
     },
     {
-      "id": "techcrunch-ai-sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.1,
+      "id": "infoq-ai-ml-data-engineering-article-your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag-evaluations-before-wrong-answers-ship",
+      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks. By Tejas Kumar",
+      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 8.4,
       "tags": [
+        "Hot News",
         "Model",
-        "Policy"
+        "Research"
       ],
-      "publishedAt": "2026-12-23T22:19:38.000Z"
+      "publishedAt": "2026-12-23T09:00:00.000Z"
     },
     {
-      "id": "openai-news-a-sonnet-for-another-machine",
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "sourceName": "OpenAI News",
-      "score": 8,
-      "tags": [
-        "Agent AI",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "id": "google-deepmind-bringing-real-time-security-oversight-to-ai-agents",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "sourceName": "Google DeepMind",
-      "score": 8,
-      "tags": [
-        "Agent AI",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-22T14:02:46.000Z"
-    },
-    {
-      "id": "openai-news-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "sourceName": "OpenAI News",
+      "id": "rameznaam-com-anthropic-s-new-ai-research-data-looks-remarkably-to-openai-and-google-s",
+      "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
+      "summary": "Tin AI từ Hacker News AI về \"Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+      "sourceName": "rameznaam.com",
       "score": 7.9,
       "tags": [
-        "Model"
+        "Research"
       ],
-      "publishedAt": "2026-12-22T19:00:00.000Z"
+      "publishedAt": "2026-12-26T00:24:43.000Z"
+    },
+    {
+      "id": "techcrunch-ai-2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "sourceName": "TechCrunch AI",
+      "score": 7.8,
+      "tags": [
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-25T23:25:29.000Z"
     },
     {
       "id": "techcrunch-ai-in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
@@ -163,6 +140,30 @@
         "Agent AI"
       ],
       "publishedAt": "2026-12-24T22:32:42.000Z"
+    },
+    {
+      "id": "techcrunch-ai-popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "sourceName": "TechCrunch AI",
+      "score": 7.8,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-24T15:00:00.000Z"
+    },
+    {
+      "id": "mit-technology-review-ai-is-giving-people-an-extreme-case-of-future-shock",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "sourceName": "MIT Technology Review",
+      "score": 7.7,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-24T10:00:00.000Z"
     }
   ]
 }
