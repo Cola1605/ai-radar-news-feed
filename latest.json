@@ -1,13 +1,41 @@
 {
-  "generatedAt": "2026-12-26T01:25:31.790Z",
-  "latestPublishedAt": "2026-12-26T00:24:43.000Z",
-  "newItemCount": 7,
-  "dateKey": "2026-12-26",
+  "generatedAt": "2026-12-27T00:57:41.437Z",
+  "latestPublishedAt": "2026-12-26T20:19:00.000Z",
+  "newItemCount": 6,
+  "dateKey": "2026-12-27",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 225,
+  "totalCount": 217,
   "items": [
+    {
+      "id": "the-decoder-anthropic-s-internal-model-7-can-solve-complex-problems-without-showing-its-work",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered....",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Hot News",
+        "Model",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-26T19:10:36.000Z"
+    },
+    {
+      "id": "the-decoder-claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder .",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "sourceName": "The Decoder",
+      "score": 9.7,
+      "tags": [
+        "Model",
+        "Research",
+        "Policy"
+      ],
+      "publishedAt": "2026-12-26T09:34:32.000Z"
+    },
     {
       "id": "the-decoder-flashcua-is-a-fast-open-source-alternative-to-openai-s-skydive-for-computer-use",
       "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
@@ -24,10 +52,10 @@
       "publishedAt": "2026-12-25T19:35:47.000Z"
     },
     {
-      "id": "the-decoder-even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information....",
-      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "id": "the-decoder-researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions....",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
       "sourceName": "The Decoder",
       "score": 9.5,
       "tags": [
@@ -35,86 +63,7 @@
         "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-12-25T08:00:10.000Z"
-    },
-    {
-      "id": "the-decoder-gemini-helium-for-cyber-is-google-s-latest-ai-model-for-cyber-defense",
-      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder .",
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-      "sourceName": "The Decoder",
-      "score": 9.5,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-24T11:46:27.000Z"
-    },
-    {
-      "id": "techcrunch-ai-inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.9,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-23T18:51:10.000Z"
-    },
-    {
-      "id": "the-decoder-new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
-      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder .",
-      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-      "sourceName": "The Decoder",
-      "score": 8.8,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-25T09:20:41.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-outperforming-its-qwen3-5-4-foundation",
-      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
-      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.4,
-      "tags": [
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-24T21:00:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-article-your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag-evaluations-before-wrong-answers-ship",
-      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks. By Tejas Kumar",
-      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 8.4,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Research"
-      ],
-      "publishedAt": "2026-12-23T09:00:00.000Z"
-    },
-    {
-      "id": "rameznaam-com-anthropic-s-new-ai-research-data-looks-remarkably-to-openai-and-google-s",
-      "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
-      "summary": "Tin AI từ Hacker News AI về \"Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
-      "sourceName": "rameznaam.com",
-      "score": 7.9,
-      "tags": [
-        "Research"
-      ],
-      "publishedAt": "2026-12-26T00:24:43.000Z"
+      "publishedAt": "2026-12-26T08:12:33.000Z"
     },
     {
       "id": "techcrunch-ai-2026-was-the-year-ai-pace-quitting-became-a-thing",
@@ -130,12 +79,51 @@
       "publishedAt": "2026-12-25T23:25:29.000Z"
     },
     {
+      "id": "infoq-ai-ml-data-engineering-openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-outperforming-its-qwen3-5-4-foundation",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
+      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 7.7,
+      "tags": [
+        "Agent AI",
+        "Research"
+      ],
+      "publishedAt": "2026-12-24T21:00:00.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model",
+      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kubernetes backend for models too large for one eight-GPU node. By Andrew Hoblitzell",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 7.2,
+      "tags": [
+        "Model",
+        "Infra"
+      ],
+      "publishedAt": "2026-12-26T20:19:00.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-cloudflare-infire-is-a-rust-inference-engine-designed-for-more-efficient-gpu-utilization",
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 7.2,
+      "tags": [
+        "Model",
+        "Infra"
+      ],
+      "publishedAt": "2026-12-26T10:00:00.000Z"
+    },
+    {
       "id": "techcrunch-ai-in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "sourceName": "TechCrunch AI",
-      "score": 7.8,
+      "score": 7.1,
       "tags": [
         "Agent AI"
       ],
@@ -147,7 +135,7 @@
       "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "sourceName": "TechCrunch AI",
-      "score": 7.8,
+      "score": 7.1,
       "tags": [
         "Model"
       ],
@@ -159,11 +147,23 @@
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "sourceName": "MIT Technology Review",
-      "score": 7.7,
+      "score": 7,
       "tags": [
         "Model"
       ],
       "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "id": "infoq-ai-ml-data-engineering-hardwood-1-1-evolves-the-ai-native-parquet-reader-into-a-parallel-writer-for-local-and-s3-storage",
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 6.9,
+      "tags": [
+        "Research"
+      ],
+      "publishedAt": "2026-12-25T06:06:00.000Z"
     }
   ]
 }
