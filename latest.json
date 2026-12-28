@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T00:57:41.437Z",
-  "latestPublishedAt": "2026-12-26T20:19:00.000Z",
-  "newItemCount": 6,
-  "dateKey": "2026-12-27",
+  "generatedAt": "2026-12-28T01:24:32.705Z",
+  "latestPublishedAt": "2026-12-28T00:12:41.000Z",
+  "newItemCount": 8,
+  "dateKey": "2026-12-28",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 217,
+  "totalCount": 216,
   "items": [
     {
       "id": "the-decoder-anthropic-s-internal-model-7-can-solve-complex-problems-without-showing-its-work",
@@ -23,73 +23,80 @@
       "publishedAt": "2026-12-26T19:10:36.000Z"
     },
     {
-      "id": "the-decoder-claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder .",
-      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
+      "id": "techcrunch-ai-google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "sourceName": "TechCrunch AI",
+      "score": 9.5,
       "tags": [
         "Model",
-        "Research",
         "Policy"
       ],
-      "publishedAt": "2026-12-26T09:34:32.000Z"
+      "publishedAt": "2026-12-27T19:32:22.000Z"
     },
     {
-      "id": "the-decoder-flashcua-is-a-fast-open-source-alternative-to-openai-s-skydive-for-computer-use",
-      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive....",
-      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-      "sourceName": "The Decoder",
-      "score": 9.7,
-      "tags": [
-        "Hot News",
-        "Model",
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-25T19:35:47.000Z"
-    },
-    {
-      "id": "the-decoder-researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
-      "title": "Researchers test AI agents on cloning popular open-source software without source code",
-      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions....",
-      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "id": "the-decoder-google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption....",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
       "sourceName": "The Decoder",
       "score": 9.5,
       "tags": [
         "Model",
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-26T08:12:33.000Z"
-    },
-    {
-      "id": "techcrunch-ai-2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "sourceName": "TechCrunch AI",
-      "score": 7.8,
-      "tags": [
-        "Research",
         "Policy"
       ],
-      "publishedAt": "2026-12-25T23:25:29.000Z"
+      "publishedAt": "2026-12-27T18:35:03.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-outperforming-its-qwen3-5-4-foundation",
-      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
-      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 7.7,
+      "id": "the-decoder-poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it....",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "sourceName": "The Decoder",
+      "score": 9.5,
       "tags": [
-        "Agent AI",
+        "Model",
         "Research"
       ],
-      "publishedAt": "2026-12-24T21:00:00.000Z"
+      "publishedAt": "2026-12-27T14:19:17.000Z"
+    },
+    {
+      "id": "the-decoder-ai-models-think-gpt-6-2-astra-is-hilarious-humans-don-t",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions....",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "sourceName": "The Decoder",
+      "score": 8.8,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-27T15:09:44.000Z"
+    },
+    {
+      "id": "google-deepmind-dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Tin AI từ Google DeepMind về \"Dedicated cryptanalysis safeguards for Gemini\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "sourceName": "Google DeepMind",
+      "score": 8,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-27T14:50:31.000Z"
+    },
+    {
+      "id": "emergent-sh-mistral-discovery-launches-as-open-ai-science-research-team",
+      "title": "Mistral Discovery Launches as Open AI Science Research Team",
+      "summary": "Tin AI từ Hacker News AI về \"Mistral Discovery Launches as Open AI Science Research Team\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://emergent.sh/news/mistral-discovery-launches-open-ai-science-research-team",
+      "sourceName": "emergent.sh",
+      "score": 7.5,
+      "tags": [
+        "Hot News",
+        "Research"
+      ],
+      "publishedAt": "2026-12-27T21:31:31.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model",
@@ -118,52 +125,41 @@
       "publishedAt": "2026-12-26T10:00:00.000Z"
     },
     {
-      "id": "techcrunch-ai-in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "id": "techcrunch-ai-asia-pacific-ends-2026-on-high-cyber-alert",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "sourceName": "TechCrunch AI",
-      "score": 7.1,
-      "tags": [
-        "Agent AI"
-      ],
-      "publishedAt": "2026-12-24T22:32:42.000Z"
-    },
-    {
-      "id": "techcrunch-ai-popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "sourceName": "TechCrunch AI",
-      "score": 7.1,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-24T15:00:00.000Z"
-    },
-    {
-      "id": "mit-technology-review-ai-is-giving-people-an-extreme-case-of-future-shock",
-      "title": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "sourceName": "MIT Technology Review",
       "score": 7,
       "tags": [
-        "Model"
+        "Policy"
       ],
-      "publishedAt": "2026-12-24T10:00:00.000Z"
+      "publishedAt": "2026-12-27T17:00:00.000Z"
     },
     {
-      "id": "infoq-ai-ml-data-engineering-hardwood-1-1-evolves-the-ai-native-parquet-reader-into-a-parallel-writer-for-local-and-s3-storage",
-      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
-      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 6.9,
+      "id": "techcrunch-ai-2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "sourceName": "TechCrunch AI",
+      "score": 7,
       "tags": [
-        "Research"
+        "Research",
+        "Policy"
       ],
-      "publishedAt": "2026-12-25T06:06:00.000Z"
+      "publishedAt": "2026-12-25T23:25:29.000Z"
+    },
+    {
+      "id": "economist-com-can-america-beat-china-in-open-ai-models",
+      "title": "Can America beat China in open AI models?",
+      "summary": "Tin AI từ Hacker News AI về \"Can America beat China in open AI models?\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "sourceName": "economist.com",
+      "score": 6.7,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-28T00:12:41.000Z"
     }
   ]
 }
