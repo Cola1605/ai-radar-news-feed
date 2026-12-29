@@ -1,26 +1,39 @@
 {
-  "generatedAt": "2026-12-28T01:24:32.705Z",
-  "latestPublishedAt": "2026-12-28T00:12:41.000Z",
+  "generatedAt": "2026-12-29T03:48:10.396Z",
+  "latestPublishedAt": "2026-12-29T01:46:38.000Z",
   "newItemCount": 8,
-  "dateKey": "2026-12-28",
+  "dateKey": "2026-12-29",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 216,
+  "totalCount": 209,
   "items": [
     {
-      "id": "the-decoder-anthropic-s-internal-model-7-can-solve-complex-problems-without-showing-its-work",
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered....",
-      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "id": "the-decoder-vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points....",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
       "sourceName": "The Decoder",
-      "score": 9.7,
+      "score": 9.5,
       "tags": [
-        "Hot News",
         "Model",
-        "Policy"
+        "Agent AI",
+        "Research"
       ],
-      "publishedAt": "2026-12-26T19:10:36.000Z"
+      "publishedAt": "2026-12-28T18:41:12.000Z"
+    },
+    {
+      "id": "the-decoder-your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly....",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "sourceName": "The Decoder",
+      "score": 9.5,
+      "tags": [
+        "Model",
+        "Research"
+      ],
+      "publishedAt": "2026-12-28T11:11:06.000Z"
     },
     {
       "id": "techcrunch-ai-google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
@@ -62,16 +75,16 @@
       "publishedAt": "2026-12-27T14:19:17.000Z"
     },
     {
-      "id": "the-decoder-ai-models-think-gpt-6-2-astra-is-hilarious-humans-don-t",
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions....",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "sourceName": "The Decoder",
-      "score": 8.8,
+      "id": "omalled-com-show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-the-browser",
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched....",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "sourceName": "omalled.com",
+      "score": 8.2,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-12-27T15:09:44.000Z"
+      "publishedAt": "2026-12-29T00:28:19.000Z"
     },
     {
       "id": "google-deepmind-dedicated-cryptanalysis-safeguards-for-gemini",
@@ -86,80 +99,65 @@
       "publishedAt": "2026-12-27T14:50:31.000Z"
     },
     {
-      "id": "emergent-sh-mistral-discovery-launches-as-open-ai-science-research-team",
-      "title": "Mistral Discovery Launches as Open AI Science Research Team",
-      "summary": "Tin AI từ Hacker News AI về \"Mistral Discovery Launches as Open AI Science Research Team\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://emergent.sh/news/mistral-discovery-launches-open-ai-science-research-team",
-      "sourceName": "emergent.sh",
-      "score": 7.5,
-      "tags": [
-        "Hot News",
-        "Research"
-      ],
-      "publishedAt": "2026-12-27T21:31:31.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model",
-      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-      "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kubernetes backend for models too large for one eight-GPU node. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 7.2,
-      "tags": [
-        "Model",
-        "Infra"
-      ],
-      "publishedAt": "2026-12-26T20:19:00.000Z"
-    },
-    {
-      "id": "infoq-ai-ml-data-engineering-cloudflare-infire-is-a-rust-inference-engine-designed-for-more-efficient-gpu-utilization",
-      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
-      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "sourceName": "InfoQ AI/ML/Data Engineering",
-      "score": 7.2,
-      "tags": [
-        "Model",
-        "Infra"
-      ],
-      "publishedAt": "2026-12-26T10:00:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-asia-pacific-ends-2026-on-high-cyber-alert",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "sourceName": "TechCrunch AI",
-      "score": 7,
+      "id": "cnbc-com-openai-s-wedding-report-shows-the-risks-of-humanizing-ai",
+      "title": "OpenAI's 'wedding' report shows the risks of humanizing AI",
+      "summary": "Tin AI từ Hacker News AI về \"OpenAI's 'wedding' report shows the risks of humanizing AI\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "sourceName": "cnbc.com",
+      "score": 7.9,
       "tags": [
         "Policy"
       ],
-      "publishedAt": "2026-12-27T17:00:00.000Z"
+      "publishedAt": "2026-12-29T01:46:38.000Z"
     },
     {
-      "id": "techcrunch-ai-2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "id": "techcrunch-ai-when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "sourceName": "TechCrunch AI",
-      "score": 7,
+      "score": 7.8,
       "tags": [
-        "Research",
-        "Policy"
+        "AI"
       ],
-      "publishedAt": "2026-12-25T23:25:29.000Z"
+      "publishedAt": "2026-12-28T20:33:01.000Z"
     },
     {
-      "id": "economist-com-can-america-beat-china-in-open-ai-models",
-      "title": "Can America beat China in open AI models?",
-      "summary": "Tin AI từ Hacker News AI về \"Can America beat China in open AI models?\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
-      "sourceName": "economist.com",
-      "score": 6.7,
+      "id": "techcrunch-ai-can-a-word-guessing-game-keep-ai-under-control",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "sourceName": "TechCrunch AI",
+      "score": 7.3,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-12-28T00:12:41.000Z"
+      "publishedAt": "2026-12-28T21:27:00.000Z"
+    },
+    {
+      "id": "thekeyword-co-amazon-is-discussing-ai-shopping-deals-with-meta-and-openai",
+      "title": "Amazon is discussing AI shopping deals with Meta and OpenAI",
+      "summary": "Tin AI từ Hacker News AI về \"Amazon is discussing AI shopping deals with Meta and OpenAI\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+      "sourceName": "thekeyword.co",
+      "score": 7.2,
+      "tags": [
+        "AI"
+      ],
+      "publishedAt": "2026-12-28T23:32:08.000Z"
+    },
+    {
+      "id": "techcrunch-ai-ai-s-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "sourceName": "TechCrunch AI",
+      "score": 7,
+      "tags": [
+        "Policy",
+        "Infra"
+      ],
+      "publishedAt": "2026-12-28T22:30:28.000Z"
     }
   ]
 }
