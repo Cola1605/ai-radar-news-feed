@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T03:48:10.396Z",
-  "latestPublishedAt": "2026-12-29T01:46:38.000Z",
+  "generatedAt": "2026-12-30T01:59:15.472Z",
+  "latestPublishedAt": "2026-12-29T19:06:07.000Z",
   "newItemCount": 8,
-  "dateKey": "2026-12-29",
+  "dateKey": "2026-12-30",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 209,
+  "totalCount": 192,
   "items": [
     {
       "id": "the-decoder-vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
@@ -23,17 +23,16 @@
       "publishedAt": "2026-12-28T18:41:12.000Z"
     },
     {
-      "id": "the-decoder-your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly....",
-      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "id": "the-decoder-hacker-steals-code-from-two-of-google-s-gemini-ai-models",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks....",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
       "sourceName": "The Decoder",
-      "score": 9.5,
+      "score": 8.8,
       "tags": [
-        "Model",
-        "Research"
+        "Model"
       ],
-      "publishedAt": "2026-12-28T11:11:06.000Z"
+      "publishedAt": "2026-12-29T17:35:23.000Z"
     },
     {
       "id": "techcrunch-ai-google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
@@ -41,7 +40,7 @@
       "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "sourceName": "TechCrunch AI",
-      "score": 9.5,
+      "score": 8.8,
       "tags": [
         "Model",
         "Policy"
@@ -49,66 +48,54 @@
       "publishedAt": "2026-12-27T19:32:22.000Z"
     },
     {
-      "id": "the-decoder-google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption....",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "id": "the-decoder-ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate....",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
       "sourceName": "The Decoder",
-      "score": 9.5,
+      "score": 8.5,
       "tags": [
         "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-27T18:35:03.000Z"
-    },
-    {
-      "id": "the-decoder-poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it....",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "sourceName": "The Decoder",
-      "score": 9.5,
-      "tags": [
-        "Model",
+        "Agent AI",
         "Research"
       ],
-      "publishedAt": "2026-12-27T14:19:17.000Z"
+      "publishedAt": "2026-12-29T10:16:13.000Z"
     },
     {
-      "id": "omalled-com-show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-the-browser",
-      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-      "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched....",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "sourceName": "omalled.com",
-      "score": 8.2,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-29T00:28:19.000Z"
-    },
-    {
-      "id": "google-deepmind-dedicated-cryptanalysis-safeguards-for-gemini",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "Tin AI từ Google DeepMind về \"Dedicated cryptanalysis safeguards for Gemini\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "sourceName": "Google DeepMind",
-      "score": 8,
-      "tags": [
-        "Model"
-      ],
-      "publishedAt": "2026-12-27T14:50:31.000Z"
-    },
-    {
-      "id": "cnbc-com-openai-s-wedding-report-shows-the-risks-of-humanizing-ai",
-      "title": "OpenAI's 'wedding' report shows the risks of humanizing AI",
-      "summary": "Tin AI từ Hacker News AI về \"OpenAI's 'wedding' report shows the risks of humanizing AI\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-      "sourceName": "cnbc.com",
-      "score": 7.9,
+      "id": "mit-technology-review-four-predictions-for-cybersecurity-in-2027",
+      "title": "Four predictions for cybersecurity in 2027",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "sourceName": "MIT Technology Review",
+      "score": 8.4,
       "tags": [
         "Policy"
       ],
-      "publishedAt": "2026-12-29T01:46:38.000Z"
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "id": "the-decoder-someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "sourceName": "The Decoder",
+      "score": 7.8,
+      "tags": [
+        "AI"
+      ],
+      "publishedAt": "2026-12-29T19:06:07.000Z"
+    },
+    {
+      "id": "techcrunch-ai-nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "sourceName": "TechCrunch AI",
+      "score": 7.8,
+      "tags": [
+        "AI"
+      ],
+      "publishedAt": "2026-12-29T16:05:00.000Z"
     },
     {
       "id": "techcrunch-ai-when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
@@ -123,41 +110,53 @@
       "publishedAt": "2026-12-28T20:33:01.000Z"
     },
     {
-      "id": "techcrunch-ai-can-a-word-guessing-game-keep-ai-under-control",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "id": "infoq-ai-ml-data-engineering-article-feeding-enterprise-knowledge-into-rag-systems-from-confluence-to-markdown-to-ai-search",
+      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and hybrid retrieval. An MCP integration exposes traceable search results to AI clients. By Gabor Koos",
+      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "sourceName": "InfoQ AI/ML/Data Engineering",
+      "score": 7.5,
+      "tags": [
+        "Research",
+        "Business"
+      ],
+      "publishedAt": "2026-12-29T11:00:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai-ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "sourceName": "TechCrunch AI",
       "score": 7.3,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-12-28T21:27:00.000Z"
+      "publishedAt": "2026-12-29T15:45:00.000Z"
     },
     {
-      "id": "thekeyword-co-amazon-is-discussing-ai-shopping-deals-with-meta-and-openai",
-      "title": "Amazon is discussing AI shopping deals with Meta and OpenAI",
-      "summary": "Tin AI từ Hacker News AI về \"Amazon is discussing AI shopping deals with Meta and OpenAI\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
-      "sourceName": "thekeyword.co",
-      "score": 7.2,
+      "id": "google-deepmind-dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Tin AI từ Google DeepMind về \"Dedicated cryptanalysis safeguards for Gemini\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "sourceName": "Google DeepMind",
+      "score": 7.3,
       "tags": [
-        "AI"
+        "Model"
       ],
-      "publishedAt": "2026-12-28T23:32:08.000Z"
+      "publishedAt": "2026-12-27T14:50:31.000Z"
     },
     {
-      "id": "techcrunch-ai-ai-s-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "sourceName": "TechCrunch AI",
-      "score": 7,
+      "id": "mit-technology-review-what-s-next-in-space-for-2027",
+      "title": "What’s next in space for 2027",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "sourceName": "MIT Technology Review",
+      "score": 6.9,
       "tags": [
-        "Policy",
-        "Infra"
+        "Hot News"
       ],
-      "publishedAt": "2026-12-28T22:30:28.000Z"
+      "publishedAt": "2026-12-28T10:00:00.000Z"
     }
   ]
 }
