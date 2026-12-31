@@ -1,65 +1,37 @@
 {
-  "generatedAt": "2026-12-30T01:59:15.472Z",
-  "latestPublishedAt": "2026-12-29T19:06:07.000Z",
-  "newItemCount": 8,
-  "dateKey": "2026-12-30",
+  "generatedAt": "2026-12-31T01:47:00.326Z",
+  "latestPublishedAt": "2026-12-30T22:32:15.000Z",
+  "newItemCount": 7,
+  "dateKey": "2026-12-31",
   "source": "AI Radar hot AI news feed",
   "sourceUrl": "https://openai.com/news/rss.xml, https://deepmind.google/blog/rss.xml, https://research.google/blog/rss/, https://techcrunch.com/category/artificial-intelligence/feed/, https://venturebeat.com/category/ai/feed/, https://the-decoder.com/feed/, https://www.technologyreview.com/feed/, https://feed.infoq.com/ai-ml-data-eng/, https://hnrss.org/newest?q=AI",
   "selectedCount": 12,
-  "totalCount": 192,
+  "totalCount": 205,
   "items": [
     {
-      "id": "the-decoder-vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points....",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "sourceName": "The Decoder",
-      "score": 9.5,
-      "tags": [
-        "Model",
-        "Agent AI",
-        "Research"
-      ],
-      "publishedAt": "2026-12-28T18:41:12.000Z"
-    },
-    {
-      "id": "the-decoder-hacker-steals-code-from-two-of-google-s-gemini-ai-models",
-      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "id": "the-decoder-alphabet-calls-the-gemini-code-theft-material-but-won-t-say-whether-model-weights-were-stolen-too",
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
       "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks....",
-      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
       "sourceName": "The Decoder",
       "score": 8.8,
       "tags": [
         "Model"
       ],
-      "publishedAt": "2026-12-29T17:35:23.000Z"
+      "publishedAt": "2026-12-30T10:08:23.000Z"
     },
     {
-      "id": "techcrunch-ai-google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "sourceName": "TechCrunch AI",
-      "score": 8.8,
-      "tags": [
-        "Model",
-        "Policy"
-      ],
-      "publishedAt": "2026-12-27T19:32:22.000Z"
-    },
-    {
-      "id": "the-decoder-ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate....",
-      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "id": "the-decoder-alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits appeared first on The Decoder .",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
       "sourceName": "The Decoder",
-      "score": 8.5,
+      "score": 8.4,
       "tags": [
-        "Model",
-        "Agent AI",
-        "Research"
+        "Hot News",
+        "Model"
       ],
-      "publishedAt": "2026-12-29T10:16:13.000Z"
+      "publishedAt": "2026-12-30T13:26:54.000Z"
     },
     {
       "id": "mit-technology-review-four-predictions-for-cybersecurity-in-2027",
@@ -74,16 +46,41 @@
       "publishedAt": "2026-12-29T10:00:00.000Z"
     },
     {
-      "id": "the-decoder-someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
-      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
-      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "id": "the-decoder-elon-musk-s-spacexsi-reportedly-trained-grok-on-claude-s-answers",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people....",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
       "sourceName": "The Decoder",
+      "score": 8.3,
+      "tags": [
+        "Model"
+      ],
+      "publishedAt": "2026-12-30T17:35:15.000Z"
+    },
+    {
+      "id": "the-decoder-bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often....",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "sourceName": "The Decoder",
+      "score": 8,
+      "tags": [
+        "Hot News",
+        "Model"
+      ],
+      "publishedAt": "2026-12-30T14:46:24.000Z"
+    },
+    {
+      "id": "techcrunch-ai-how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "sourceName": "TechCrunch AI",
       "score": 7.8,
       "tags": [
-        "AI"
+        "Model"
       ],
-      "publishedAt": "2026-12-29T19:06:07.000Z"
+      "publishedAt": "2026-12-30T15:27:00.000Z"
     },
     {
       "id": "techcrunch-ai-nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
@@ -96,18 +93,6 @@
         "AI"
       ],
       "publishedAt": "2026-12-29T16:05:00.000Z"
-    },
-    {
-      "id": "techcrunch-ai-when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "sourceName": "TechCrunch AI",
-      "score": 7.8,
-      "tags": [
-        "AI"
-      ],
-      "publishedAt": "2026-12-28T20:33:01.000Z"
     },
     {
       "id": "infoq-ai-ml-data-engineering-article-feeding-enterprise-knowledge-into-rag-systems-from-confluence-to-markdown-to-ai-search",
@@ -135,28 +120,40 @@
       "publishedAt": "2026-12-29T15:45:00.000Z"
     },
     {
-      "id": "google-deepmind-dedicated-cryptanalysis-safeguards-for-gemini",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "Tin AI từ Google DeepMind về \"Dedicated cryptanalysis safeguards for Gemini\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "sourceName": "Google DeepMind",
-      "score": 7.3,
+      "id": "thetimes-com-meta-ai-chief-humans-are-retards-and-tech-will-replace-them",
+      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+      "summary": "Tin AI từ Hacker News AI về \"Meta AI chief: Humans are 'retards' and tech will replace them\". Mở bài gốc để đọc chi tiết và đánh giá tác động với team.",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "sourceName": "thetimes.com",
+      "score": 7.2,
       "tags": [
-        "Model"
+        "AI"
       ],
-      "publishedAt": "2026-12-27T14:50:31.000Z"
+      "publishedAt": "2026-12-30T22:32:15.000Z"
     },
     {
-      "id": "mit-technology-review-what-s-next-in-space-for-2027",
-      "title": "What’s next in space for 2027",
-      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "id": "techcrunch-ai-when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "sourceName": "TechCrunch AI",
+      "score": 7.1,
+      "tags": [
+        "AI"
+      ],
+      "publishedAt": "2026-12-28T20:33:01.000Z"
+    },
+    {
+      "id": "mit-technology-review-roundtables-unveiling-the-10-breakthrough-technologies-of-2027",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
       "sourceName": "MIT Technology Review",
       "score": 6.9,
       "tags": [
         "Hot News"
       ],
-      "publishedAt": "2026-12-28T10:00:00.000Z"
+      "publishedAt": "2026-12-30T10:00:00.000Z"
     }
   ]
 }
